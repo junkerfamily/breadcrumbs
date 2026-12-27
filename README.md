@@ -1,0 +1,16 @@
+# Breadcrumbs
+
+Can a message be hidden in the order of the 26 letters, and unwound again? How far does that go?
+
+Live at https://junkerfamily.github.io/breadcrumbs/
+
+- `docs/` is the whole website. Open `docs/index.html`, no build step.
+  - `engine.js`: the reversible party room (rANS on a number from 0 to 26!-1, shown as a seating order)
+  - `words.js`: what the room knows about English
+  - `app.js`, `style.css`: the page
+- `experiments/` holds the tests behind every number on the page. Run any with `node experiments/<file>`.
+  1. `1-roundtrip.js`: messages in, seating order only, messages out
+  2. `2-rulebooks.js`: a million random rulebooks against the 720-seat ceiling
+  3. `3-filler.js`: check for uniqueness after each step, add filler if stuck
+  4. `4-sentences.js`: how much English fits, on 40 independent sentences
+  5. `5-run-it-twice.js`: compressing compressed data

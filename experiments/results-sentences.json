@@ -1,0 +1,23 @@
+{
+ "sentences": 40,
+ "avgLength": 37.8,
+ "roomBits": 88.38195332701626,
+ "strangers": {
+  "fitInOneRoom": 0,
+  "lettersPerRoom": 18,
+  "bitsPerLetter": 4.75,
+  "recovered": true
+ },
+ "friends": {
+  "fitInOneRoom": 6,
+  "lettersPerRoom": 29.8,
+  "bitsPerLetter": 2.68,
+  "recovered": true
+ },
+ "oldfriends": {
+  "fitInOneRoom": 8,
+  "lettersPerRoom": 30.4,
+  "bitsPerLetter": 2.58,
+  "recovered": true
+ }
+}

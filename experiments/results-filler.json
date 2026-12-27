@@ -1,0 +1,28 @@
+{
+ "runs": 3000,
+ "uniqueRoomsPerRun": 720,
+ "homelessPerRun": 9,
+ "avgFillerByStep": [
+  0,
+  0,
+  0.01,
+  0.04,
+  0.17,
+  13.21
+ ],
+ "avgFillerByFullness": [
+  0,
+  0,
+  0,
+  0,
+  0.55,
+  0.76,
+  1.07,
+  1.58,
+  3.8,
+  7.53,
+  20.17,
+  123.04
+ ],
+ "worst": 719
+}

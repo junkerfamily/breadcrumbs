@@ -85,6 +85,7 @@ const RULES = [
 ].map(([name, f]) => { const seen = new Map(); let clash = null; for (const r of P720) { const k = f(r).join(''); if (seen.has(k)) clash ??= [seen.get(k), r]; else seen.set(k, r); } return { name, f, n: seen.size, clash }; });
 $('rules').innerHTML = RULES.map((r, i) => `<button data-v="${i}"><span>${r.name}</span><em>${r.n === 720 ? '✓ reversible' : '✕ ' + r.n + ' of 720'}</em></button>`).join('');
 const seats = r => `<div class="seats">${[...r].map(g => `<i style="background:${HUES['ADNQUZ'.indexOf(g) % 5]};${g === 'Z' ? 'background:#c9b6ff' : g === 'N' ? 'box-shadow:inset 0 0 0 1.5px #2b0d1c55' : ''}">${g}</i>`).join('')}</div>`;
+$('scene').innerHTML = `<h3>Before</h3>${seats('AUDZN')}<h3>Q walks in</h3>${seats('ZADNQU')}<p>U is suddenly at Q’s side and Z is as far away as possible. The room itself says who came in.</p>`;
 function rule(i) { const r = RULES[i]; press($('rules'), i);
   const [a, b] = r.clash || [[...'NQDZUA']]; $('ex').innerHTML = r.clash
     ? `<h3>One room</h3>${seats(a)}<h3>A different room</h3>${seats(b)}<h3>Both end up like this</h3>${seats(r.f(a))}<p><b>Stuck.</b> 720 rooms went in and only ${r.n} came out, so some starting rooms can’t be recovered.</p>`
@@ -142,7 +143,7 @@ bars('cap', [['Strangers', 18], ['Letter friends', 29.8], ['Word friends', 30.4]
 bars('ladder', [['One sentence', 1], ['Short story, 5,000 words', 311], ['Novel, 80,000 words', 4978], ['Three-minute song', 260687], ['Human genome', 69131724], ['Two-hour film', 452580842]].map(([l, v], i) => [l, v, i === 0, Math.max(.01, Math.log10(v) / 8.7)]), 1, v => v < 1e6 ? num(v) : (v / 1e6).toFixed(0) + ' million');
 $('after').innerHTML = [...BC.GUESTS].map(g => `<option${g === 'Q' ? ' selected' : ''}>${g}</option>`).join('');
 const next = () => { const p = BC.mix($('after').value.toLowerCase()); bars('next', [...p].map((v, i) => [i === 26 ? 'end of the word' : BC.CHARS[i].toUpperCase(), v]).sort((a, b) => b[1] - a[1]).slice(0, 5), 1, v => (v * 100).toFixed(0) + '%'); }; $('after').onchange = next; next();
-$('six').innerHTML = [['DNA', 'the molecule'], ['DAN', 'a person'], ['AND', 'a word'], ['NAD', 'a molecule that powers your cells'], ['ADN', 'DNA, in Spanish and French'], ['NDA', 'a promise to keep a secret']].map(([a, b]) => `<div${a === 'DAN' ? ' class="me"' : ''}><b>${a}</b>${b}</div>`).join('');
+$('six').innerHTML = [['DNA', 'the molecule'], ['DAN', 'who had this idea'], ['AND', 'a word'], ['NAD', 'a molecule that powers your cells'], ['ADN', 'DNA, in Spanish and French'], ['NDA', 'a promise to keep a secret']].map(([a, b]) => `<div${a === 'DAN' ? ' class="me"' : ''}><b>${a}</b>${b}</div>`).join('');
 
 // ================= one key, one song =================
 let tune = null, songKey = '', audio = null, ticker = 0;

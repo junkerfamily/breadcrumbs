@@ -38,13 +38,23 @@
   </div>
 </header>
 
-<nav class="scroll" aria-label="Sections"><a href="#trick">The trick</a><a href="#undo">What can be undone</a><a href="#full">When the room fills</a><a href="#ace">The ace</a><a href="#filler">Filler</a><a href="#friends">Q and U</a><a href="#song">One key, one song</a><a href="#dna">DNA</a><a href="#verdict">Verdict</a></nav>
+<nav class="scroll" aria-label="Sections"><a href="#story">Dan’s idea</a><a href="#trick">The trick</a><a href="#undo">What can be undone</a><a href="#full">When the room fills</a><a href="#ace">The ace</a><a href="#filler">Filler</a><a href="#friends">Q and U</a><a href="#song">One key, one song</a><a href="#dna">DNA</a><a href="#verdict">Verdict</a></nav>
 
 <main>
+<section class="band tint" id="story"><div class="in two">
+  <div>
+    <h2>Dan pictured the alphabet as a party</h2>
+    <p>For a long time Dan has carried around an idea called breadcrumbs. Change some data with a rule, and let the change itself leave a clue about which rule it was. Read the clue and you can undo the rule, then the one before it, all the way back to the start.</p>
+    <p>The eureka moment was a party room where every letter is a guest. Someone new walks in and the room reacts. Q is best friends with U, so U comes to stand at Q’s side. Z can’t stand Q and moves well away. Anyone who looks at the room can tell that Q must have arrived.</p>
+    <p>The big hope was that one small key could unravel a whole story, a song or even a video, the way a string of letters holds the code for a human body. It cost Dan some sleep. So here is the idea, tested, with the hard truth welcome either way.</p>
+  </div>
+  <div id="scene"></div>
+</div></section>
+
 <section class="band" id="trick"><div class="in two">
   <div>
-    <h2>Your times-ten idea is the real mechanism</h2>
-    <p>See 1230 and you suspect a times ten, because of the zero. Go one step further: multiply by ten and <em>add the new digit</em>. The last digit always says who arrived last, and dividing by ten puts the room back as it was.</p>
+    <h2>Dan’s times-ten idea is the real mechanism</h2>
+    <p>Dan’s first example was a number. See 1230 and you suspect a times ten, because of the zero. Go one step further: multiply by ten and <em>add the new digit</em>. The last digit always says who arrived last, and dividing by ten puts the room back as it was.</p>
     <p>With letters, multiply by 27 (26 letters and a space). The remainder is the breadcrumb. Unwinding runs backwards, so the end of the message goes in first and it all comes out in reading order. The big number becomes a seating order, because 26 guests can sit in 403,291,461,126,605,635,584,000,000 different ways and each way can stand for one number.</p>
   </div>
   <div class="steps" id="steps"></div>
@@ -52,7 +62,7 @@
 
 <section class="band tint" id="undo"><div class="in">
   <h2>Which party reactions can be undone?</h2>
-  <p>Six guests can sit in 720 ways. I ran each reaction on all 720. If two different rooms end up looking the same, nobody can say which one you started from. Pick a reaction to see it.</p>
+  <p>Six guests can sit in 720 ways. Each reaction was run on all 720. If two different rooms end up looking the same, nobody can say which one you started from. Pick a reaction to see it.</p>
   <div class="two lab"><div id="rules"></div><div id="ex" aria-live="polite"></div></div>
   <p class="find">A reversible rule turns 720 rooms into 720 rooms, so every room is a possible result. The room alone can never prove that the rule happened. A clue needs rooms that <em>could not</em> have occurred, and that means empty space.</p>
 </div></section>
@@ -69,7 +79,7 @@
 
 <section class="band tint" id="ace"><div class="in">
   <h2>The ace in the hole: new rules at every step don’t add seats</h2>
-  <p>This was the most hopeful part of the idea. I gave the small room a completely new set of reversible rules for every letter at every step, one million times, and counted how many different seatings the 729 stories reached. That count is the most stories you could ever tell apart.</p>
+  <p>Dan’s ace was to use a different rule for the first change, the tenth and the Nth, to keep giving the room new life. So the small room got a completely new set of reversible rules for every letter at every step, one million times over. The chart counts how many different seatings the 729 stories reached. That count is the most stories you could ever tell apart.</p>
   <div class="scroll"><svg id="hist" role="img" aria-label="Histogram of distinct rooms reached by one million random rulebooks, all below the ceiling of 720"></svg></div>
   <div class="row"><button id="roll">Try 2,000 more rulebooks here</button><p id="rollSay">The best of the million reached 511. Keeping the same rules at every step did no better: also 511, with the same average of 458.</p></div>
   <p class="find">Changing the rules moves stories to different seats. It can’t make a 721st seat. That isn’t a shortage of cleverness or computer speed: 729 stories into 720 rooms means some room holds two.</p>
@@ -77,8 +87,8 @@
 
 <section class="band" id="filler"><div class="in two">
   <div>
-    <h2>Your filler idea works, right up to the last seat</h2>
-    <p>I ran your rule as you described it: after each step, check that the room is unique, and if it isn’t, add filler until it is. In 3,000 parties out of 3,000 it gave 720 stories a seating of their own, which is every seating there is. The other nine had nowhere to go. Random rules without filler reach 458 on average.</p>
+    <h2>Dan’s filler idea works, right up to the last seat</h2>
+    <p>Dan saw that two histories could end in the same room, and had a fix: after each step, check that the room is unique, and if it isn’t, add filler until it is. In 3,000 parties out of 3,000 it gave 720 stories a seating of their own, which is every seating there is. The other nine had nowhere to go. Random rules without filler reach 458 on average.</p>
     <p>Two costs come with it. The last seats need a lot of filler, up to 719 moves for one letter. And to check that a room is unique you need a guest book of every other possible story. That’s easy at 729 and impossible at 26 letters. The times-27 rule gets the same guarantee with no filler and no guest book.</p>
   </div>
   <div><h3>Average filler moves to find a free seat</h3><div class="bars" id="fill"></div><p class="note">3,000 simulated parties, last letter of six.</p></div>
@@ -88,11 +98,11 @@
   <div>
     <h2>Q being best friends with U is what makes it compact</h2>
     <p>If Q just came in, everyone expects U, so U should hardly disturb the room. A surprise like Z should disturb it a lot. Give each guest space according to how surprising they are, and far more of them fit.</p>
-    <p>This is also where changing the rules at each step pays off. My rule for the next letter depends on the letters before it. The room stays the same size, but the message gets smaller.</p>
+    <p>This is also where changing the rules at each step pays off. The rule for the next letter depends on the letters before it. The room stays the same size, but the message gets smaller.</p>
     <div class="row"><label for="after">After</label><select id="after"></select><span>the room expects</span></div>
     <div class="bars" id="next"></div>
   </div>
-  <div><h3>Letters that fit in one 26-guest room</h3><div class="bars" id="cap"></div><p class="note">First three rows: measured on 40 standard speech-test sentences I didn’t tune for. In one room, 8 of the 40 fit whole. The sentence at the top is a friendly case, since the room knows most of its words. The last row assumes about 1 bit per letter, the order of magnitude Claude Shannon estimated for English in 1951.</p></div>
+  <div><h3>Letters that fit in one 26-guest room</h3><div class="bars" id="cap"></div><p class="note">First three rows: measured on 40 standard speech-test sentences the room wasn’t tuned for. In one room, 8 of the 40 fit whole. The sentence at the top is a friendly case, since the room knows most of its words. The last row assumes about 1 bit per letter, the order of magnitude Claude Shannon estimated for English in 1951.</p></div>
 </div></section>
 
 <section class="band night" id="song"><div class="in">
@@ -101,16 +111,16 @@
   <svg id="roll2" role="img" aria-label="Piano roll of the song grown from the key"></svg>
   <div class="row"><button id="sing" class="go">Play it</button><button id="swap">Swap two guests</button><code id="skey"></code></div>
   <p id="songSay"></p>
-  <p>The song isn’t stored in the key. The key picks one song out of the 403 septillion that my song-writing program is able to write. If yours isn’t among them, no key leads to it. A streaming link works the same way: a few characters reach any track, because the music already sits at the other end.</p>
+  <p>The song isn’t stored in the key. The key picks one song out of the 403 septillion that this page’s song-writing program is able to write. If yours isn’t among them, no key leads to it. A streaming link works the same way: a few characters reach any track, because the music already sits at the other end.</p>
 </div></section>
 
 <section class="band" id="dna"><div class="in">
-  <h2>DNA is the best argument for your vision, and it plays by the same rules</h2>
+  <h2>DNA is the best argument for Dan’s vision, and it plays by the same rules</h2>
   <div class="six" id="six"></div>
-  <p class="wide">Three letters, six seatings, and each one means something. That is the whole trick at its smallest: the order carries the message.</p>
+  <p class="wide">Three letters, six seatings, and each one means something. That is the whole trick at its smallest: the order carries the message. It’s also why Dan has always felt a pull toward DNA.</p>
   <div class="two">
-    <div><p>DNA doesn’t hold a picture of a body. It holds a recipe, and a living cell already knows how to cook. That’s a small key plus a rich machine, just like the song above. Your filler has a cousin here too: only 1 to 2% of our genome codes for proteins, and about 54% is repeated sequence, though some of the rest does real work as switches and structure.</p></div>
-    <div><p>But the recipe isn’t tiny. It is 3.055 billion letters long, about 764 megabytes, because nature needed that room. And engineers who store files in synthetic DNA do use your swap-it-out rule: a method called DNA Fountain checks each strand, rejects the troublesome ones and generates others.</p></div>
+    <div><p>DNA doesn’t hold a picture of a body. It holds a recipe, and a living cell already knows how to cook. That’s a small key plus a rich machine, just like the song above. Dan’s filler has a cousin here too: only 1 to 2% of our genome codes for proteins, and about 54% is repeated sequence, though some of the rest does real work as switches and structure.</p></div>
+    <div><p>But the recipe isn’t tiny. It is 3.055 billion letters long, about 764 megabytes, because nature needed that room. And engineers who store files in synthetic DNA do use a swap-it-out rule like Dan’s: a method called DNA Fountain checks each strand, rejects the troublesome ones and generates others.</p></div>
   </div>
   <h3>How many 26-guest rooms would it take?</h3>
   <div class="bars" id="ladder"></div>
@@ -120,18 +130,18 @@
 <section class="band butter" id="verdict"><div class="in">
   <h2>The verdict</h2>
   <div class="two">
-    <div><h3>You were right</h3><ul>
-      <li><b>A reversible step can leave its own clue.</b> I made 18,000 round trips with random messages, reading back only the seating. No errors.</li>
+    <div><h3>Dan was right</h3><ul>
+      <li><b>A reversible step can leave its own clue.</b> Random messages made 18,000 round trips, read back from the seating alone. No errors.</li>
       <li><b>A sentence fits in 26 letters.</b> 18 characters if the guests are strangers, 57 for the friendly sentence at the top, about 30 for everyday English.</li>
       <li><b>Filler gets you unstuck.</b> It used every seating there was.</li>
       <li><b>Friendships matter.</b> Knowing that U follows Q is most of what compression is.</li>
-      <li><b>The first steps can say how long the message is.</b> My version doesn’t need it: the room is back in alphabetical order when everyone has left.</li></ul></div>
-    <div><h3>You can let this go</h3><ul>
+      <li><b>The first steps can say how long the message is.</b> This version doesn’t need it: the room is back in alphabetical order when everyone has left.</li></ul></div>
+    <div><h3>Dan can let this go</h3><ul>
       <li><b>One small key for any story, song or film.</b> There are more stories than keys, so some would have to share. No rule, however strange or however late it is applied, changes that count.</li>
-      <li><b>Shrinking the result again and again.</b> I ran a strong compressor on its own output. 14,327 bytes became 5,358, then 5,362, then 5,366. After the first pass there is nothing left to remove.</li></ul></div>
+      <li><b>Shrinking the result again and again.</b> A strong compressor was run on its own output. 14,327 bytes became 5,358, then 5,362, then 5,366. After the first pass there is nothing left to remove.</li></ul></div>
   </div>
-  <p class="wide big">It wasn’t a waste of time. A researcher named Jarek Duda worked out the same mechanism, a single number that grows with every arrival and whose remainder names the last guest. It’s called asymmetric numeral systems, and it is in Zstandard, Apple’s LZFSE, JPEG XL, and CRAM, a format used to store DNA data.</p>
-  <p class="wide">So sleep well. The only way to fit more is to invite more guests (the order of a 52-card deck holds two and a half times as much), to know them better, or to keep more knowledge in the machine that reads the key.</p>
+  <p class="wide big">It wasn’t a waste of time. Dan got there from a party, and a researcher named Jarek Duda worked out the same mechanism, a single number that grows with every arrival and whose remainder names the last guest. It’s called asymmetric numeral systems, and it is in Zstandard, Apple’s LZFSE, JPEG XL, and CRAM, a format used to store DNA data.</p>
+  <p class="wide">So Dan can sleep well. The only way to fit more is to invite more guests (the order of a 52-card deck holds two and a half times as much), to know them better, or to keep more knowledge in the machine that reads the key.</p>
   <p class="note">Sources: <a href="https://arxiv.org/abs/1311.2540">Duda, Asymmetric numeral systems</a>, <a href="https://en.wikipedia.org/wiki/Asymmetric_numeral_systems">where ANS is used</a>, <a href="https://en.wikipedia.org/wiki/CRAM_(file_format)">CRAM</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9186530/">the complete human genome</a>, <a href="https://en.wikipedia.org/wiki/Human_genome">protein-coding share</a>, <a href="https://www.biorxiv.org/content/10.1101/074237.full">DNA Fountain</a>, <a href="https://www.nokia.com/bell-labs/publications-and-media/publications/prediction-and-entropy-of-printed-english/">Shannon on English</a>.</p>
 </div></section>
 </main>

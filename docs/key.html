@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The mutating key</title>
+<meta name="claude:search" content="An interactive test of a 26-letter key that never changes size. Each letter that comes down takes the middle seat, and the others move toward or away from it depending on ten personality traits. Type up to six letters, watch each move, then unwind the key by asking which letters could have come before. Party-coloured letter tiles, a seat map and result charts.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="key.css">
+</head><body>
+<header class="band wall"><div class="in">
+  <h1>The key never grows, and it can still be unwound</h1>
+  <p class="lede">This is Dan’s mechanism as Dan described it. A letter comes down and takes the middle. Letters like it move five seats closer, the rest move five seats away. Nothing is added to the key.</p>
+  <div class="scroll" id="wrap"><div id="stage" aria-hidden="true"></div></div>
+  <div class="panel">
+    <div class="row"><label for="word">Letters coming down</label><input id="word" type="text" maxlength="6" value="PARTY" autocomplete="off" autocapitalize="characters" spellcheck="false"><button id="next" class="go">Next move</button><button id="run">Play all</button><button id="reset">Start over</button></div>
+    <div id="drops" class="chips"></div>
+    <p id="say" aria-live="polite"></p>
+    <div class="row key"><span>Key</span><code id="key"></code></div>
+  </div>
+</div></header>
+
+<main>
+<section class="band" id="back"><div class="in">
+  <h2>Would that have happened?</h2>
+  <p>Look only at the finished key. The last letter is easy, since it’s sitting in the middle. For the one before it, take all 26 letters in turn, put everyone back where that letter would have found them, and ask whether the room could really have looked like that. Most can’t: someone who should have moved closer is standing too far away.</p>
+  <div id="who" class="who"></div><p id="whoSay" class="find"></p>
+  <div class="row"><button id="unwind">Unwind the whole key</button><p id="found"></p></div>
+</div></section>
+
+<section class="band tint" id="like"><div class="in two">
+  <div>
+    <h2>What makes two letters alike</h2>
+    <p>Every letter has ten traits, each at a level from 1 to 10, dealt out at random here. Two letters share a trait when they’re within two levels of each other, and they’re alike when they share at least five. The traits themselves don’t matter, just as Dan guessed. Only the yes or no does.</p>
+    <p>The choice of test does matter. When “like” meant <em>at least as strong as the middle letter on five traits</em>, about 8 letters passed the question above. With shared traits, about 2 do.</p>
+    <div class="row"><label for="pa">Middle</label><select id="pa"></select><label for="pb">Other letter</label><select id="pb"></select></div>
+  </div>
+  <div id="traits"></div>
+</div></section>
+
+<section class="band" id="far"><div class="in">
+  <h2>How far back can it be unwound?</h2>
+  <div class="two">
+    <div><h3>The real key, 26 letters</h3><div class="tests" id="tests"></div></div>
+    <div><h3>A short key of 10 letters, every message checked</h3><div class="bars" id="cliff"></div><p class="note">Share of messages that can be unwound with certainty, by message length. It uses the same rule with a move of two seats. A key this short has 3,628,800 arrangements.</p></div>
+  </div>
+  <p class="find">Memory runs out because the key never grows. Each new letter writes its clue over older ones. After 20 letters, the average key has at least 19,000 different messages that would all have produced it, and every one passes “would that have happened?”</p>
+</div></section>
+
+<section class="band butter" id="answer"><div class="in two">
+  <div><h2>Can it be built? Yes.</h2><p>Setting the five nearest letters aside does what Dan wanted. Without it they would cross the middle. With it, nobody crosses and no two letters ever want the same seat.</p></div>
+  <div><h2>Can you look back? Yes, for up to 16 letters.</h2><p>After that the question still has answers, just too many of them. Stronger clues don’t avoid this. They cost memory: the shared-traits test can’t reach past 16 letters, while the looser one could reach 18.</p></div>
+</div></section>
+</main>
+<nav class="scroll" aria-label="Pages"><a href="index.html">Back to Breadcrumbs</a><a href="https://github.com/junkerfamily/breadcrumbs">Code and experiments</a></nav>
+<script src="mutate.js"></script><script src="key.js"></script>
+</body></html>

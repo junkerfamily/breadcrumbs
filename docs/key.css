@@ -1,0 +1,14 @@
+#stage{position:relative;height:190px;min-width:800px;border-radius:16px 16px 0 0;background:linear-gradient(#e8718f 0 62%,#54102e 62% 63.500%,#8f3a22 63.500%,#74290f);overflow:hidden}
+#wrap{margin:0 -8px}
+#stage:before{content:"";position:absolute;left:calc(100%/46*23);width:calc(100%/46);top:0;bottom:0;background:#ffd45e66}
+#stage b{position:absolute;top:12px;font-size:14px;color:#2b0d1c;transform:translateX(-50%)}
+.t{position:absolute;width:calc(100%/46);top:88px;transition:left .6s cubic-bezier(.4,.1,.3,1.1),top .5s;display:grid;place-items:center}
+.t i{font:400 20px/1 "Bagel Fat One",Figtree;width:calc(100% - 3px);height:36px;display:grid;place-items:center;border-radius:8px;background:#fff;color:#2b0d1c;transition:background .3s}
+.t.mid i{background:#ffd45e}.t.like i{background:#8fd8ea}.t.un i{background:#ff9d5c}.t.near i{background:#e9c7d3}
+.t small{font-size:13px;color:#fff;height:16px;line-height:16px}
+#word{width:150px;background:#fff;color:#2b0d1c;text-transform:uppercase;font-weight:700;letter-spacing:.1em}.panel .row:first-child{justify-content:flex-start}
+#say{min-height:3.100em;margin:12px 0;max-width:none}#drops button{min-width:44px;padding:8px}#drops{min-height:44px}
+.who{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px;margin:18px 0}.who i{font:400 22px/1 "Bagel Fat One",Figtree;padding:10px 0;text-align:center;border-radius:10px;background:var(--none);color:var(--dim);text-decoration:line-through;text-decoration-thickness:2px}.who i.yes{background:var(--ok);color:#fff;text-decoration:none}.who i.last{background:#ffd45e;color:#2b0d1c;text-decoration:none}
+.tr{display:grid;grid-template-columns:120px minmax(0,1fr) 62px;gap:12px;align-items:center;font-size:15px;padding:4px 0}.tr div{position:relative;height:22px;border-radius:6px;background:var(--none)}.tr u{position:absolute;top:1px;width:20px;height:20px;border-radius:50%;font:700 13px/20px Figtree;text-align:center;text-decoration:none;color:#2b0d1c;transform:translateX(-50%);background:#ffd45e}.tr u+u{background:#8fd8ea}.tr.no{opacity:.62}
+.tests div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:11px 0;border-top:1.5px solid var(--line)}.tests b{white-space:nowrap}
+@media(max-width:760px){.who{grid-template-columns:repeat(9,minmax(0,1fr))}.tr{grid-template-columns:96px minmax(0,1fr) 56px;gap:8px}}

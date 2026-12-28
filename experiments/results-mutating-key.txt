@@ -1,0 +1,68 @@
+# 26-letter key, test = share 5 of 10 traits (within 2 levels), move 5
+every 4-letter message: 456976 messages, 456976 keys
+every 5-letter message: 11881376 messages, 11881376 keys
+six letters: 308915776 messages, 308915768 keys, 8 shared
+
+# unwinding from the key alone
+len 5 explanations 1 truth-found 1 pasts-checked 153552  0.0s
+len 5 explanations 1 truth-found 1 pasts-checked 23520  0.0s
+len 5 explanations 1 truth-found 1 pasts-checked 386680  0.0s
+len 5 explanations 1 truth-found 1 pasts-checked 77420  0.0s
+len 5 explanations 1 truth-found 1 pasts-checked 376124  0.0s
+len 7 explanations 1 truth-found 1 pasts-checked 104160  0.0s
+len 7 explanations 1 truth-found 1 pasts-checked 66640  0.0s
+len 7 explanations 1 truth-found 1 pasts-checked 2058000  0.3s
+len 7 explanations 1 truth-found 1 pasts-checked 1691082  0.2s
+len 7 explanations 1 truth-found 1 pasts-checked 811440  0.1s
+len 7 explanations 1 truth-found 1 pasts-checked 1151010  0.2s
+len 7 explanations 1 truth-found 1 pasts-checked 696360  0.1s
+len 7 explanations 1 truth-found 1 pasts-checked 88838  0.0s
+len 8 explanations 1 truth-found 1 pasts-checked 10776920  1.5s
+len 8 explanations 1 truth-found 1 pasts-checked 23619848  3.2s
+len 8 explanations 1 truth-found 1 pasts-checked 23799888  3.1s
+len 8 explanations 1 truth-found 1 pasts-checked 23821056  3.3s
+len 8 explanations 1 truth-found 1 pasts-checked 79405108  9.5s
+len 8 explanations 1 truth-found 1 pasts-checked 22128960  2.8s
+len 8 explanations 1 truth-found 1 pasts-checked 3090644  0.4s
+len 8 explanations 1 truth-found 1 pasts-checked 15876000  2.0s
+len 8 explanations 1 truth-found 1 pasts-checked 5830104  0.7s
+len 8 explanations 1 truth-found 1 pasts-checked 24516989  3.2s
+len 8 explanations 1 truth-found 1 pasts-checked 58174662  7.7s
+len 8 explanations 1 truth-found 1 pasts-checked 69654256  10.1s
+
+# 9-letter key, every key and message
+small 9
+keys 362880
+1 messages 9 keys 9 unwindable 1.0000
+2 messages 81 keys 81 unwindable 1.0000
+3 messages 729 keys 685 unwindable 0.9040
+4 messages 6561 keys 5477 unwindable 0.7557
+5 messages 59049 keys 38656 unwindable 0.4995
+6 messages 531441 keys 150718 unwindable 0.0965
+7 messages 4782969 keys 211924 unwindable 0.0010
+8 messages 43046721 keys 214756 unwindable 0.0000
+9 messages 387420489 keys 214848 unwindable 0.0000
+10 messages 3486784401 keys 214848 unwindable 0.0000
+11 messages 31381059609 keys 214848 unwindable 0.0000
+12 messages 282429536481 keys 214848 unwindable 0.0000
+13 messages 2541865828329 keys 214848 unwindable 0.0000
+14 messages 22876792454961 keys 214848 unwindable 0.0000
+# 10-letter key
+keys 3628800
+1 messages 10 keys 10 unwindable 1.0000
+2 messages 100 keys 100 unwindable 1.0000
+3 messages 1000 keys 1000 unwindable 1.0000
+4 messages 10000 keys 9867 unwindable 0.9743
+5 messages 100000 keys 92688 unwindable 0.8606
+6 messages 1000000 keys 607983 unwindable 0.3739
+7 messages 10000000 keys 1390364 unwindable 0.0173
+8 messages 100000000 keys 1538430 unwindable 0.0001
+9 messages 1000000000 keys 1546666 unwindable 0.0000
+
+close letters 26 all keys 88.4 bits keys that pass 79.8 bits -> at most 16.98 letters; 20-letter messages per passing key (at least) 1.9e+4
+asgood letters 26 all keys 88.4 bits keys that pass 86.2 bits -> at most 18.33 letters; 20-letter messages per passing key (at least) 2.3e+2
+close letters 9 all keys 362880 keys that pass 214848 -> at most 5.59 letters; 20-letter messages per passing key (at least) 
+close letters 10 all keys 3628800 keys that pass 1550880 -> at most 6.19 letters; 20-letter messages per passing key (at least) 
+
+{"test":"close","samples":400,"averageCandidates":1.74,"onlyOneLeft":200,"trueLetterAmongThem":400}
+{"test":"asgood","samples":200,"averageCandidates":7.58,"onlyOneLeft":0,"trueLetterAmongThem":200}

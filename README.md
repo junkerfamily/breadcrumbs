@@ -14,3 +14,4 @@ Live at https://junkerfamily.github.io/breadcrumbs/
   3. `3-filler.js`: check for uniqueness after each step, add filler if stuck
   4. `4-sentences.js`: how much English fits, on 40 independent sentences
   5. `5-run-it-twice.js`: compressing compressed data
+  6. `6-mutating-key.c`, `6-table.js`, `6-ceiling.js`, `6-who-came-before.js`: Dan's fixed-size key that letters mutate (page: `docs/key.html`)

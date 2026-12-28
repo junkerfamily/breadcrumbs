@@ -2,12 +2,12 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Breadcrumbs</title>
-<meta name="description" content="A short, playful story in 12 slides: leave breadcrumbs, find your way home, and see whether data can do the same.">
+<meta name="description" content="A short, playful slide story: leave breadcrumbs, find your way home, and see whether data can do the same.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="deck.css">
 </head><body class="woods">
-<header><a href="#1">Breadcrumbs</a><a href="#12" id="skip">Skip to the tool</a></header>
+<header><a href="#1">Breadcrumbs</a><a href="#13" id="skip">Skip to the tool</a></header>
 <main id="deck">
 
 <section class="slide title">
@@ -39,15 +39,22 @@
 </section>
 
 <section class="slide stack">
+  <div class="text"><h2 tabindex="-1">Call a word, and the room becomes a key</h2>
+  <p>Let’s hide the word ICE. Call its letters one at a time and watch the room rearrange itself.</p></div>
+  <div class="room" id="hideRoom" aria-hidden="true"></div>
+  <div class="row"><button class="go" id="hide">Call I</button><div class="drops" id="hideDrops" aria-hidden="true"></div></div><p class="say" id="hideSay" aria-live="polite"></p>
+</section>
+
+<section class="slide stack">
   <div class="text"><h2 tabindex="-1">Would that have happened?</h2>
   <p>Nobody wrote anything down, but the room itself is a clue. D was just called to the middle. D’s friends are blue. Only one of these rooms is possible. <b>Which one?</b></p></div>
   <div class="pair" id="pair"></div><p class="say" id="pairSay" aria-live="polite"></p>
 </section>
 
 <section class="slide split">
-  <div class="text"><h2 tabindex="-1">Pitfall one: two messages, same room</h2>
-  <p>To hide a message, call its letters one by one. The order everyone ends up standing in is your <b>key</b>.</p>
-  <p>But now and then two different messages leave the very same key. Was L called first, or N? Nobody can tell.</p></div>
+  <div class="text"><h2 tabindex="-1">Pitfall one: two words, same key</h2>
+  <p>Hide ICE, or hide DICE. Either way, every guest ends up standing in exactly the same spot.</p>
+  <p>So if a friend hands you this key, which word was it? Nobody can tell.</p></div>
   <div class="cards" id="clash"></div>
 </section>
 

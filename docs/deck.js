@@ -7,7 +7,7 @@ const names = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and
 const enter = {}, leave = {};
 
 // ---- slides and the trail of crumbs ----
-const slides = [...document.querySelectorAll('.slide')], LOOK = ['woods', 'woods', 'bulb', 'party', 'party', 'pit', 'pit', 'fix', 'fix', 'party', 'bulb', 'woods'], CRUMB = 'M4 9 8 3l6-1 5 4 1 6-4 6-7 1-6-4Z';
+const slides = [...document.querySelectorAll('.slide')], LOOK = ['woods', 'woods', 'bulb', 'party', 'party', 'party', 'pit', 'pit', 'fix', 'fix', 'party', 'bulb', 'woods'], CRUMB = 'M4 9 8 3l6-1 5 4 1 6-4 6-7 1-6-4Z';
 let at = -1;
 $('trail').innerHTML = slides.map((s, i) => `<button data-go="${i + 1}" aria-label="Slide ${i + 1}: ${s.querySelector('h1,h2').textContent}"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="${CRUMB}"/></svg></button>`).join('');
 function show(i, first) {
@@ -46,7 +46,7 @@ $('scene2').innerHTML = wood(760, 480, P2, [[250, 125, .7], [390, 105, .75], [52
 $('guess').onclick = e => { const v = e.target.dataset.v; if (!v) return; const ok = v === '10'; $('zero').className = ok ? 'hit' : ''; $('rule').textContent = ok ? '× 10' : '?';
   $('guessSay').textContent = ok ? 'Yes, and the zero on the end gave it away. The change left its own crumb, so you can undo it. Now imagine a small key that unwinds, crumb by crumb, into a whole message.' : v === '5' ? 'That would have made 128, so it can’t be that. Try another.' : 'That would have made 61.5, so it can’t be that. Try another.'; };
 
-// ---- 4 and 5: a small party ----
+// ---- 4 and 6: a small party ----
 const PALS = ['AE', 'AH', 'BD', 'BG', 'CF', 'CI', 'DE', 'DG', 'EI', 'FH', 'BF', 'GI', 'CH'], pal = Array.from({ length: 9 }, (_, i) => Array.from({ length: 9 }, (_, j) => +PALS.some(p => p === L(i) + L(j) || p === L(j) + L(i))));
 const guest = (g, happy) => `<svg viewBox="0 0 60 78" aria-hidden="true"><path class="body" d="M4 30a26 26 0 0 1 52 0v48H4Z"/><circle class="eye" cx="21" cy="24" r="3.2"/><circle class="eye" cx="39" cy="24" r="3.2"/><path class="face" d="${happy ? 'M22 32q8 7 16 0' : 'M24 35h12'}"/><text x="30" y="66">${L(g)}</text></svg>`;
 const mood = (x, g) => g === x ? 'mid' : pal[x][g] ? 'friend' : 'other';
@@ -58,23 +58,33 @@ const mood = (x, g) => g === x ? 'mid' : pal[x][g] ? 'friend' : 'other';
   $('pair').onclick = e => { const b = e.target.closest('button'); if (!b) return; const [no, yes] = $('pair').children; no.className = 'no'; yes.className = 'yes'; no.querySelector('[data-g=E]').classList.add('oops');
     $('pairSay').textContent = `${b.dataset.v === '1' ? 'Right.' : 'Not that one.'} In the top room E is D’s friend, but E is stuck at the back behind A and H. If D had just been called, E would have come in close. Ask that about every guest, over and over, and you can walk back to the start.`; }; }
 
-// ---- 6 and 8: two messages, one key ----
-const TWINS = ['YVLNMW', 'YVNLMW'], strip = (k, other) => k.map((g, i) => `<i${other && other[i] !== g ? ' class="diff"' : ''}>${L(g)}</i>`).join('');
-const twins = every => { const [a, b] = TWINS.map(w => keyOf(w, every)), same = a.every((g, i) => g === b[i]); return TWINS.map((w, i) => `<div><div class="word">${[...w].map(c => `<i${'LN'.includes(c) ? ' class="hot"' : ''}>${c}</i>`).join('')}</div><p class="cap">leaves the key</p><div class="strip" aria-label="${(i ? b : a).map(L).join('')}">${strip(i ? b : a, i ? a : b)}</div></div>`).join('') + `<p class="verdict">${same ? 'The two keys are identical.' : 'Now the two keys are different.'}</p>`; };
-$('clash').innerHTML = twins(0);
-{ let on = false; const paint = () => { $('fixed').innerHTML = twins(on ? 3 : 0); $('shuffle').textContent = on ? 'Turn the shuffle off' : 'Turn the shuffle on'; $('shuffle').setAttribute('aria-pressed', on); $('shuffleSay').textContent = on ? 'Fixed. All 308,915,776 six-letter messages were tried: 8 clashes without the shuffle, none with it.' : ''; }; $('shuffle').onclick = () => { on = !on; paint(); }; paint(); }
+// ---- 5: hide a word in the small party ----
+const small = (w, every) => code(w).reduce((k, x, i) => { const o = MK.down(k, x, pal, 0); return every && (i + 1) % every === 0 ? MK.jumble(o) : o; }, MK.start(9));
+{ const WORD = code('ICE'), el = MK.start(9).map(g => { const d = document.createElement('div'); d.className = 'guest'; $('hideRoom').append(d); return d; }); let n = 0;
+  const paint = () => { const x = n && n < 4 ? WORD[n - 1] : -1, done = n === 4, line = small('ICE'.slice(0, n), 0);
+    line.forEach((g, i) => { el[g].style.left = i / 9 * 100 + '%'; el[g].className = 'guest ' + (x < 0 ? '' : mood(x, g)); el[g].innerHTML = guest(g, x < 0 || mood(x, g) !== 'other'); });
+    $('hideDrops').innerHTML = WORD.map((c, i) => `<i class="${i === n - 1 ? 'now' : i < n ? 'in' : ''}">${L(c)}</i>`).join('');
+    $('hide').textContent = n < 3 ? `Call ${L(WORD[n])}` : done ? 'Start over' : 'What’s the key?';
+    $('hideSay').textContent = done ? `The key is just the order they’re standing in: ${line.map(L).join(' ')}. Nobody was added and nobody left, but ICE is hidden in there.` : n ? `${L(x)} takes the middle. Its friends are blue, and they come in close.` : 'Everyone starts in alphabetical order.'; };
+  $('hide').onclick = () => { n = (n + 1) % 5; paint(); }; leave[4] = () => { n = 0; paint(); }; paint(); }
 
-// ---- 7: old crumbs wear away ----
+// ---- 7 and 9: two words, one key ----
+const twins = every => { const W = ['ICE', 'DICE'], K = W.map(w => small(w, every)), same = K[0].every((g, i) => g === K[1][i]);
+  return W.map((w, j) => `<div><div class="word">${[...w].map(c => `<i>${c}</i>`).join('')}</div><p class="cap">leaves this key</p><div class="line" role="img" aria-label="${K[j].map(L).join(' ')}">${K[j].map(g => `<span class="mini">${guest(g, true)}</span>`).join('')}</div></div>`).join('') + `<p class="verdict">${same ? 'Two words, one key.' : 'Two words, two keys.'}</p>`; };
+$('clash').innerHTML = twins(0);
+{ let on = false; const paint = () => { $('fixed').innerHTML = twins(on ? 3 : 0); $('shuffle').textContent = on ? 'Turn the shuffle off' : 'Turn the shuffle on'; $('shuffle').setAttribute('aria-pressed', on); $('shuffleSay').textContent = on ? 'Fixed. In the full 26-letter room, every six-letter message was tried with the shuffle on, and no two clashed.' : ''; }; $('shuffle').onclick = () => { on = !on; paint(); }; paint(); }
+
+// ---- 8: old crumbs wear away ----
 $('cols').innerHTML = [100, 100, 100, 97, 86, 37, 2, 0].map((v, i) => `<div><span>${v}%<u style="height:${v * .88}%"></u></span><em>${i + 1}</em></div>`).join('');
 
-// ---- 9: agree first ----
+// ---- 10: agree first ----
 { const SENT = ['queen', 'danced', 'kingdom'], key = keyOf(SENT.join(''), 0), last = key[MID], prev = new Set(); for (const r of MK.before(key, like)) for (let p = 0; p < 26; p++) if (MK.possible(MK.centre(r, p), like)) prev.add(p);
   const c = (w, i) => w.charCodeAt(w.length + i) - 97, ends = STORY[2].filter(w => c(w, -1) === last), pass = ends.filter(w => prev.has(c(w, -2))), box = document.querySelectorAll('.slots b'); let n = 0;
   const SAY = ['Here are the 100 places it could be.', `${L(last)} is in the middle of the room, so the place ends in ${L(last)}. That leaves ${ends.length} of 100.`, `Would that have happened? Only ${pass.length} pass: ${names(pass)}.`, 'Only one sentence leads all the way back to A, B, C: queen danced kingdom.'], ASK = ['Who’s in the middle?', 'Would that have happened?', 'Follow the trail to the start', 'Start over'];
   const paint = () => { const keep = [STORY[2], ends, pass, [SENT[2]]][n]; $('places').innerHTML = STORY[2].map(w => `<i class="${n && keep.includes(w) ? 'in' : n ? 'out' : ''}">${w}</i>`).join(''); $('narrow').textContent = ASK[n]; $('narrowSay').textContent = SAY[n]; box.forEach((b, i) => b.textContent = n === 3 ? SENT[i] : '?'); };
-  $('narrow').onclick = () => { n = (n + 1) % 4; paint(); }; leave[8] = () => { n = 0; paint(); }; paint(); }
+  $('narrow').onclick = () => { n = (n + 1) % 4; paint(); }; leave[9] = () => { n = 0; paint(); }; paint(); }
 
-// ---- 10: the working example ----
+// ---- 11: the working example ----
 { const WORD = code('PARTY'), EVERY = 3, tiles = MK.start().map(g => { const t = document.createElement('div'); t.className = 't'; t.innerHTML = `<i>${L(g)}</i>`; $('stage').append(t); return t; });
   const F = []; let key = MK.start(); const add = (order, cls, say, i) => F.push({ order: order.map((g, s) => [g, s, cls(g, s)]), say, i });
   add(key, () => '', 'Everyone starts in alphabetical order. That’s home.', -1);
@@ -93,12 +103,12 @@ $('cols').innerHTML = [100, 100, 100, 97, 86, 37, 2, 0].map((v, i) => `<div><spa
     paint(dir > 0 ? undefined : f === 0 ? 'Home again, in alphabetical order. The page was given only the key, and it found PARTY.' : `${L(WORD[known])} was in the middle, so ${L(WORD[known])} was called ${known === 4 ? 'last' : 'before ' + L(WORD[known + 1])}. Put everyone back where they were…`); };
   const roll = () => { t = setInterval(move, dir > 0 ? 1500 : 650); move(); };
   let w; const search = () => { $('play').disabled = $('step').disabled = true; $('stageSay').textContent = 'Asking “would that have happened?” all the way back…'; w ??= new Worker('unwind.js'); const fail = () => { $('play').disabled = false; $('stageSay').textContent = 'The search couldn’t run in this browser.'; }; w.onerror = fail;
-    w.onmessage = ({ data }) => { if (at !== 9) return; $('play').disabled = false; if (data.found.length !== 1 || data.found[0] !== 'PARTY') return fail(); dir = -1; known = 5; roll(); }; w.postMessage({ id: 1, key, len: 5, like: plain, every: EVERY }); };
+    w.onmessage = ({ data }) => { if (at !== 10) return; $('play').disabled = false; if (data.found.length !== 1 || data.found[0] !== 'PARTY') return fail(); dir = -1; known = 5; roll(); }; w.postMessage({ id: 1, key, len: 5, like: plain, every: EVERY }); };
   $('play').onclick = () => { if (t) { halt(); return paint($('stageSay').textContent); } if (dir > 0 && f === END) return search(); if (dir < 0 && f === 0) { dir = 1; known = 5; } roll(); };
   $('step').onclick = () => { halt(); move(); };
-  leave[9] = () => { halt(); f = 0; dir = 1; known = 5; $('play').disabled = false; paint(); }; paint(); }
+  leave[10] = () => { halt(); f = 0; dir = 1; known = 5; $('play').disabled = false; paint(); }; paint(); }
 
-// ---- 12: the tool ----
+// ---- 13: the tool ----
 { const S = [0, 1, 2].map(i => $('s' + i)), EVERY = 3; S.forEach((s, i) => { s.innerHTML = [...STORY[i]].sort().map(w => `<option>${w}</option>`).join(''); s.onchange = () => paint(); });
   let key; const HELP = 'Send the key to a friend. They can read it here.', paint = () => { key = keyOf(S.map(s => s.value).join(''), EVERY).map(L).join(''); $('myStrip').innerHTML = [...key].map(c => `<i>${c}</i>`).join(''); $('makeSay').textContent = HELP; };
   const pick = () => { S.forEach((s, i) => s.value = STORY[i][Math.random() * STORY[i].length | 0]); paint(); }; $('surprise').onclick = pick; ['queen', 'danced', 'kingdom'].forEach((w, i) => S[i].value = w); paint();

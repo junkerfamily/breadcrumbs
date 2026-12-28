@@ -14,11 +14,11 @@ function show(i, first) {
   if (i === at) return; leave[at]?.(); document.documentElement.style.setProperty('--from', i < at ? '-28px' : '28px'); at = i;
   slides.forEach((s, j) => s.classList.toggle('on', j === i)); slides[i].scrollTop = 0; document.body.className = LOOK[i];
   [...$('trail').children].forEach((b, j) => { b.className = j <= i ? 'been' : ''; j === i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'); });
-  $('prev').disabled = i === 0; $('next').disabled = i === slides.length - 1; $('skip').hidden = i === slides.length - 1; enter[i]?.();
+  $('prev').style.visibility = i ? '' : 'hidden'; $('next').textContent = i === slides.length - 1 ? 'Start again' : 'Next'; $('skip').hidden = i === slides.length - 1; enter[i]?.();
   if (!first) slides[i].querySelector('h1,h2').focus({ preventScroll: true });
 }
 const read = () => Math.min(slides.length, Math.max(1, parseInt(location.hash.slice(1)) || 1)) - 1, go = i => { if (i >= 0 && i < slides.length) location.hash = i + 1; };
-addEventListener('hashchange', () => show(read())); $('prev').onclick = () => go(at - 1); $('next').onclick = () => go(at + 1);
+addEventListener('hashchange', () => show(read())); $('prev').onclick = () => go(at - 1); $('next').onclick = () => go(at === slides.length - 1 ? 0 : at + 1);
 document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(b.dataset.go - 1); });
 addEventListener('keydown', e => { if (e.target.closest('input,select') || e.metaKey || e.ctrlKey || e.altKey) return; if (e.key === 'ArrowRight' || e.key === 'PageDown') go(at + 1); if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(at - 1); });
 let sx, sy; $('deck').addEventListener('touchstart', e => { sx = e.target.closest('input,select') ? null : e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });

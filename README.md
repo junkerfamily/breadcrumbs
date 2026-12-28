@@ -16,6 +16,11 @@ Live at https://junkerfamily.github.io/breadcrumbs/
   5. `5-run-it-twice.js`: compressing compressed data
   6. `6-mutating-key.c`, `6-table.js`, `6-ceiling.js`, `6-who-came-before.js`: Dan's fixed-size key that letters mutate (page: `docs/key.html`)
   7. `7-jumble.c`, `7-page-check.js`: a reversible jumble after every Nth letter, and a check of the page's own unwinder
-  8. `8-words.c`, `8-page-check.js`: messages made only of 5-letter words
+  8. `8-words.c`, `8-page-check.js`: messages made only of 5-letter words, and a check of the page's word and sentence unwinder
   9. `9-three-words.c`: unwinding three 5-letter words (15 letters) from the key alone, checked against every possible three-word message
   10. `10-last-word.c`: if the last five letters make a real word, how often is it the right one?
+  11. `11-markers.c`: known markers (A, B, C ...) between the words: do they expose false trails, and do they extend the reach?
+  12. `12-hundred-words.c`, `12-clashes.c`, `words-100.txt`: longer messages made of only 100 words, unwound by meeting in the middle
+  13. `13-traits.js`: do the number of traits and the 1-10 scale matter?
+  14. `14-pattern.c`, `14-small.c`, `words-567.txt`: words that must follow an agreed pattern of lengths, such as 5, 6, 7
+  15. `15-story.js`, `words-story.txt`: who, did what, where: an agreed kind of word at each spot

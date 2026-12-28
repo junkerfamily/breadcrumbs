@@ -1,0 +1,32 @@
+# Known markers between words: word A word B word C ...
+
+# Small key: 10 letters, 12 made-up 3-letter words, every message, average of 4 personality sets
+# kind (0 none, 1 marker between words, 2 marker after every word), words, different keys, % unwindable with certainty
+0 1 12 100.0
+0 2 144 100.0
+0 3 1722 99.3
+0 4 19631 89.7
+0 5 151760 38.2
+0 6 375287 1.9
+0 7 436289 0.0
+1 1 12 100.0
+1 2 144 100.0
+1 3 1712 98.2
+1 4 19091 84.8
+1 5 131600 29.2
+1 6 255730 0.9
+1 7 312454 0.0
+2 1 12 100.0
+2 2 144 99.3
+2 3 1692 95.8
+2 4 16987 67.4
+2 5 66295 7.7
+2 6 107955 0.2
+2 7 122802 0.0
+
+# 26-letter key, 3 random words from the page's 8,524: how many real words could have been the last one, same messages with and without markers
+both finished 45 | gave up: without 0, with 0
+without markers: avg 2.20 words pass, certain 20, worst 9
+with markers: avg 1.51, certain 26, worst 5
+markers fewer in 15, more in 2
+flute 4>0  every 0>0  waved 1>0  snick 5>1  inkle 1>0  albee 0>0  shush 1>1  glint 2>1  hence 2>1  bande 0>1  zokor 0>0  grasp 2>0  frizz 0>0  embox 0>0  peace 0>0  soupy 1>0  spout 1>1  lemon 3>1  rheme 1>0  scour 0>0  skink 0>0  khadi 0>0  reest 1>1  aroar 1>1  quint 1>1  rosal 0>0  psalm 0>0  pikel 0>1  bodhi 0>0  filar 0>0  beden 1>1  brail 3>0  animi 0>0  aught 6>1  aegis 0>0  yagua 2>0  wispy 1>1  gelly 1>1  vison 2>1  kreng 1>1  husho 0>0  hakam 0>0  jiggy 0>0  plume 2>2  sappy 8>4  

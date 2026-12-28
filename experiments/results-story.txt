@@ -1,0 +1,4 @@
+# who (5 letters), did what (6), where (7): 100 words each, words-story.txt, 9% of pairs alike
+100 who x 100 did x 100 where: 1000000 sentences, 1000000 different keys, 0 clashes
+25 of 25 random one-sentence messages unwound to the true sentence only (14-pattern.c)
+the page's own personalities (47% alike): also 1,000,000 different keys, with no jumble, every 3 letters and every letter; the page's unwinder found only the true sentence for 189 of 189 random ones

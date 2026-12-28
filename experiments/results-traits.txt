@@ -1,0 +1,79 @@
+# Do the traits matter? Only through the share of letter pairs that come out alike.
+10 traits, scale 1-10, a match is within 2, alike needs 5: 47% of pairs alike
+4 traits, scale 1-10, a match is within 2, alike needs 2: 59% of pairs alike
+6 traits, scale 1-10, a match is within 2, alike needs 3: 54% of pairs alike
+20 traits, scale 1-10, a match is within 2, alike needs 10: 38% of pairs alike
+50 traits, scale 1-10, a match is within 2, alike needs 25: 24% of pairs alike
+10 traits, scale 1-3, a match is within 2, alike needs 5: 100% of pairs alike
+10 traits, scale 1-5, a match is within 2, alike needs 5: 98% of pairs alike
+10 traits, scale 1-20, a match is within 2, alike needs 5: 6% of pairs alike
+10 traits, scale 1-100, a match is within 2, alike needs 5: 0% of pairs alike
+10 traits, scale 1-100, a match is within 22, alike needs 5: 36% of pairs alike
+10 traits, scale 1-10, a match is within 2, alike needs 3: 89% of pairs alike
+10 traits, scale 1-10, a match is within 2, alike needs 7: 9% of pairs alike
+1 traits, scale 1-10, a match is within 2, alike needs 1: 44% of pairs alike
+
+# What that share does (random alike-tables; clashes are among all 11,881,376 five-letter messages, 3 tables each)
+== 0 alike
+room 88.4 bits, 18.8 random letters
+five random letters: clashes 0
+five random letters: clashes 0
+five random letters: clashes 0
+small key certain: 4 words 99%, 5 words 90%
+could have come before: 26.0 of 26 letters (true one missed 0 of 150)
+could have come before: 26.0 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 6 9 10 10 161  (12 keys)
+== 0.1 alike
+room 86.9 bits, 18.5 random letters
+five random letters: clashes 37
+five random letters: clashes 11
+five random letters: clashes 88
+small key certain: 4 words 98%, 5 words 76%
+could have come before: 12.7 of 26 letters (true one missed 0 of 150)
+could have come before: 9.2 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 11 72 350 1430 29123  (12 keys)
+== 0.25 alike
+room 84.0 bits, 17.9 random letters
+five random letters: clashes 29
+five random letters: clashes 30
+five random letters: clashes 29
+small key certain: 4 words 95%, 5 words 59%
+could have come before: 4.4 of 26 letters (true one missed 0 of 150)
+could have come before: 3.6 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 46 1673 16649 371367 18431248  (12 keys)
+== 0.5 alike
+room 79.4 bits, 16.9 random letters
+five random letters: clashes 0
+five random letters: clashes 0
+five random letters: clashes 0
+small key certain: 4 words 88%, 5 words 34%
+could have come before: 1.5 of 26 letters (true one missed 0 of 150)
+could have come before: 1.6 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 203 6085 180474 8488875 1686266489  (12 keys)
+== 0.75 alike
+room 82.7 bits, 17.6 random letters
+five random letters: clashes 0
+five random letters: clashes 4
+five random letters: clashes 14
+small key certain: 4 words 92%, 5 words 46%
+could have come before: 2.7 of 26 letters (true one missed 0 of 150)
+could have come before: 2.8 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 140 1939 29902 896978 14231317  (12 keys)
+== 0.9 alike
+room 86.4 bits, 18.4 random letters
+five random letters: clashes 59
+five random letters: clashes 40
+five random letters: clashes 62
+small key certain: 4 words 97%, 5 words 74%
+could have come before: 8.9 of 26 letters (true one missed 0 of 150)
+could have come before: 8.1 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 44 201 420 898 40682  (12 keys)
+== 1 alike
+room 88.4 bits, 18.8 random letters
+five random letters: clashes 0
+five random letters: clashes 0
+five random letters: clashes 0
+small key certain: 4 words 99%, 5 words 90%
+could have come before: 26.0 of 26 letters (true one missed 0 of 150)
+could have come before: 26.0 of 26 letters (true one missed 0 of 150)
+typical false trails (word endings) after 1..5 letters undone: 6 9 10 10 161  (12 keys)

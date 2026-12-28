@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The mutating key</title>
-<meta name="claude:search" content="An interactive test of a 26-letter key that never changes size. Each letter that comes down takes the middle seat, and the others move toward or away from it depending on ten personality traits. Type up to six letters, watch each move, switch on a card-style jumble, limit messages to 5-letter words, then unwind the key by asking which letters could have come before. Party-coloured letter tiles, a seat map and result charts.">
+<meta name="claude:search" content="An interactive test of a 26-letter key that never changes size. Each letter that comes down takes the middle seat, and the others move toward or away from it depending on ten personality traits. Type up to six letters, watch each move, switch on a card-style jumble, limit messages to 5-letter words, build a who-did-what-where sentence, then unwind the key by asking which letters could have come before. Party-coloured letter tiles, a seat map and result charts.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="key.css">
@@ -12,8 +12,8 @@
   <p class="lede">This is Dan’s mechanism as Dan described it. A letter comes down and takes the middle. Letters like it move five seats closer, the rest move five seats away. Nothing is added to the key.</p>
   <div class="scroll" id="wrap"><div id="stage" aria-hidden="true"></div></div>
   <div class="panel">
-    <div class="row"><span>Message</span><div class="seg" id="mode" role="group" aria-label="What the message can be made of"><button data-v="letters">Any letters</button><button data-v="words">5-letter words</button></div></div>
-    <div class="row"><label for="word">Letters coming down</label><input id="word" type="text" maxlength="6" value="PARTY" autocomplete="off" autocapitalize="characters" spellcheck="false"><button id="next" class="go">Next move</button><button id="run">Play all</button><button id="reset">Start over</button><button id="pick" hidden>Pick words for me</button></div>
+    <div class="row"><span>Message</span><div class="seg" id="mode" role="group" aria-label="What the message can be made of"><button data-v="letters">Any letters</button><button data-v="words">5-letter words</button><button data-v="story">A sentence</button></div></div>
+    <div class="row"><label for="word" id="wordLabel">Letters coming down</label><input id="word" type="text" maxlength="6" value="PARTY" autocomplete="off" autocapitalize="characters" spellcheck="false"><span id="slots" hidden><select id="s0" aria-label="Who"></select><select id="s1" aria-label="Did what"></select><select id="s2" aria-label="Where"></select></span><button id="next" class="go">Next move</button><button id="run">Play all</button><button id="reset">Start over</button><button id="pick" hidden>Pick words for me</button></div>
     <p id="oops" hidden></p>
     <div class="row"><span>Smart jumble</span><div class="seg" id="every" role="group" aria-label="When to jumble the key"><button data-v="0">Off</button><button data-v="3">Every 3 letters</button><button data-v="1">Every letter</button><button data-v="5" id="perWord" hidden>After each word</button></div></div>
     <div id="drops" class="chips"></div>
@@ -77,11 +77,26 @@
   <p class="find">A smaller vocabulary reaches further but can say less. There’s no “the” or “and” here, and a whole story still won’t fit.</p></div>
 </div></section>
 
+<section class="band tint" id="story"><div class="in two">
+  <div>
+    <h2>What if the words made a sentence?</h2>
+    <p>Dan’s next thought was that the more you both agree on in advance, the bigger the message can be. So agree on this: the first word is always <em>who</em> and has 5 letters, the second is <em>what they did</em> and has 6, and the third is <em>where</em> and has 7.</p>
+    <p>There are 100 words to choose from at each spot. That makes a million sentences of 18 letters each. The little words, like “the” and “to”, are left for the reader to fill in.</p>
+    <div class="row"><button id="tryStory">Try QUEEN DANCED KINGDOM</button></div>
+  </div>
+  <div><h3>Four-word messages a short key can unwind for certain</h3><div class="bars" id="agree"></div>
+  <p class="note">A key of 10 letters, with 12 made-up words of each length and every message checked. It’s the agreement that helps, not the changing lengths.</p>
+  <h3>What’s been tested</h3>
+  <p><b>One sentence:</b> all 1,000,000 leave different keys on the real 26-letter key.</p>
+  <p><b>Six words, 36 letters:</b> 25 of 25 random messages in the 5, 6, 7, 5, 6, 7 pattern were unwound from the key alone. That needed a faster program and choosier letters, which are alike only when they share seven traits, not five.</p>
+  <p class="find">The message can be longer than the key, because the key only has to say which words were picked.</p></div>
+</div></section>
+
 <section class="band butter" id="answer"><div class="in two">
   <div><h2>Can it be built? Yes.</h2><p>Setting the five nearest letters aside does what Dan wanted. Without it they would cross the middle. With it, nobody crosses and no two letters ever want the same seat.</p></div>
-  <div><h2>Can you look back? Yes, for up to 16 letters.</h2><p>With 5-letter words it’s up to 30. After that the question still has answers, just too many of them. Stronger clues don’t avoid this. They cost memory: the shared-traits test can’t reach past 16 letters, while the looser one could reach 18.</p></div>
+  <div><h2>Can you look back? Yes, for up to 16 letters.</h2><p>With 5-letter words it’s up to 30, and a smaller agreed list reaches further. After that the question still has answers, just too many of them. Stronger clues don’t avoid this. They cost memory: the shared-traits test can’t reach past 16 letters, while the looser one could reach 18.</p></div>
 </div></section>
 </main>
 <nav class="scroll" aria-label="Pages"><a href="index.html">Back to Breadcrumbs</a><a href="https://github.com/junkerfamily/breadcrumbs">Code and experiments</a></nav>
-<script src="mutate.js"></script><script src="words5.js"></script><script src="key.js"></script>
+<script src="mutate.js"></script><script src="words5.js"></script><script src="story.js"></script><script src="key.js"></script>
 </body></html>

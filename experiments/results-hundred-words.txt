@@ -1,0 +1,95 @@
+# 100 story words (words-100.txt), 26-letter key, no jumble
+# all 100,000,000 four-word messages: 0 clashes
+# 25 random five-word messages: 25 of 25 unwound to the true message only
+6 words, 30 letters, meeting at letter 26
+  key 1: 5745600 pasts at letter 26, 1s
+  key 2: 11520 pasts at letter 26, 0s
+  key 3: 9626688 pasts at letter 26, 0s
+  key 4: 43746 pasts at letter 26, 0s
+  key 5: 12664800 pasts at letter 26, 0s
+  key 6: 677836 pasts at letter 26, 0s
+  key 7: 329340 pasts at letter 26, 0s
+  key 8: 6109065 pasts at letter 26, 0s
+  key 9: 8088192 pasts at letter 26, 0s
+  key 10: 10368 pasts at letter 26, 0s
+  key 11: 218944 pasts at letter 26, 0s
+  key 12: 67720 pasts at letter 26, 0s
+  key 13: 22080 pasts at letter 26, 0s
+  key 14: 59046696 pasts at letter 26, 2s
+  key 15: 1552488 pasts at letter 26, 0s
+  key 16: 4288 pasts at letter 26, 0s
+  key 17: 645120 pasts at letter 26, 0s
+  key 18: 621982 pasts at letter 26, 0s
+  key 19: 951822 pasts at letter 26, 0s
+  key 20: 13540608 pasts at letter 26, 1s
+  key 21: 6819236 pasts at letter 26, 1s
+  key 22: 10287360 pasts at letter 26, 2s
+  key 23: 370460 pasts at letter 26, 0s
+  key 24: 172800 pasts at letter 26, 0s
+  key 25: 9176160 pasts at letter 26, 2s
+  beginnings sent down: 210000000000, kept 22942, 544s
+  DTWKNHLYZMIPJRCFEASUGQXVOB [night about found stars giant their] explanations 1 TRUE ONE FOUND
+  YZRLTOGKXUIPHSAWQJFMVNCEBD [sweet above there climb light makes] explanations 1 TRUE ONE FOUND
+  BUTNMDLWSOYZIPXCEKFAJVHRQG [cried brave comes stone tiger sleep] explanations 1 TRUE ONE FOUND
+  AVUZPBENFCIOLTJDYHSXGMRKQW [laugh turns birds party quiet about] explanations 1 TRUE ONE FOUND
+  ZTMQWVKGYLAUDCIBXRNFOSPEHJ [loves tiger beach along birds music] explanations 1 TRUE ONE FOUND
+  JUFKMYVRBZAHISQXPETGNCLDWO [black white smile maybe ghost sings] explanations 1 TRUE ONE FOUND
+  RYIMCKLSFNOPEDVTUAGHWBZJXQ [cloud sweet climb water giant field] explanations 1 TRUE ONE FOUND
+  LKGUYQTZDAXFNRJEPBISWCVOHM [field smile music along makes their] explanations 1 TRUE ONE FOUND
+  VPIRGQXNWBEODTLYZUAKCJSFHM [black dance quiet build tells sweet] explanations 1 TRUE ONE FOUND
+  AXUSGERQWKJDVTZOMPINHYLCFB [laugh until smile puppy house giant] explanations 1 TRUE ONE FOUND
+  YBVFGXZWMCSOKEJPDANRQHUITL [small while takes sweet puppy uncle] explanations 1 TRUE ONE FOUND
+  YOTLGIZABMXNCRFJEVDUQKPSHW [until comes there cloud scary under] explanations 1 TRUE ONE FOUND
+  HQTIOMBEAWDVFRKSPUYZGJXNLC [broke tells candy brave above never] explanations 1 TRUE ONE FOUND
+  JVKWBDOEYMPQXGZFNACISUTLRH [magic smile comes cried tiger along] explanations 1 TRUE ONE FOUND
+  WKJOITYLXDPVBECFARQGZSHMUN [happy loves helps table share there] explanations 1 TRUE ONE FOUND
+  ELCDJBHSTIOMKGUZRAWVNFQXYP [helps mouse loves sleep black young] explanations 1 TRUE ONE FOUND
+  LYTJUKXVADGBIMFPOWSNRZCEHQ [brave share along along after storm] explanations 1 TRUE ONE FOUND
+  AMKFWZONPECIHSLJXUVBYGQRTD [turns table wants river cried helps] explanations 1 TRUE ONE FOUND
+  ANIRTOVUQGZFBMCEYXSPWDLHJK [cried horse cried daddy other dream] explanations 1 TRUE ONE FOUND
+  DANPCMJQLBWIVYGTSFOUHZEXRK [sleep bread never again bread lucky] explanations 1 TRUE ONE FOUND
+  LITVHUYNWBCDJEOAMPGQXSRFKZ [above bunny found opens turns white] explanations 1 TRUE ONE FOUND
+  NFRJAXZSBQVICDYEHWOKPTMGUL [green party mouse laugh lucky sword] explanations 1 TRUE ONE FOUND
+  PCSWEJGXUOHVRNFATDMKIBYQZL [every queen never sings there queen] explanations 1 TRUE ONE FOUND
+  CLVBMZGWQOKFSDTEYIJPHAUNXR [maybe funny apple trail heart sword] explanations 1 TRUE ONE FOUND
+  QUSRZPTFCMEIVHOXLJDYBKNWAG [tiger comes helps table three beach] explanations 1 TRUE ONE FOUND
+6 words: 25 of 25 unwound to the true message only (true one found 25). total 564s
+
+# Same 26-letter key, choosier letters: alike only when 7 of 10 traits match (9% of pairs)
+# all 100,000,000 four-word messages: 0 clashes; all 11,881,376 five-letter messages: 2 clashes
+6 words, 30 letters, meeting at letter 20
+  key 1: 18140784 pasts at letter 20, 5s
+  key 2: 2115214 pasts at letter 20, 0s
+  key 3: 127308642 pasts at letter 20, 4s
+  key 4: 93484563 pasts at letter 20, 3s
+  key 5: 336398 pasts at letter 20, 0s
+  key 6: 108892106 pasts at letter 20, 3s
+  key 7: 92928791 pasts at letter 20, 3s
+  key 8: 29749234 pasts at letter 20, 1s
+  key 9: 11849209 pasts at letter 20, 1s
+  key 10: 4155327 pasts at letter 20, 0s
+  beginnings sent down: 100000000, kept 2651, 4s
+  WDRIAQJHSZPFLYTVCBUOXGMEKN [apple crumb storm trail where money] explanations 1 TRUE ONE FOUND
+  IPGRXYZOBLWUJEFKVCSQTDMHNA [uncle quiet tiger makes broke table] explanations 1 TRUE ONE FOUND
+  FJHUWEMCQVGPNTDXISAOKYLZBR [never ocean sword every quiet sweet] explanations 1 TRUE ONE FOUND
+  EFMHWGLJOPXSKNDZICTARYQBUV [giant walks world gives gives again] explanations 1 TRUE ONE FOUND
+  GPHWRVXAOYLSFEKTDCUIBZQJNM [crown world tiger uncle about dance] explanations 1 TRUE ONE FOUND
+  ZIBMKWFJEPDHGNTVYXSCURLOQA [under pizza dream queen share queen] explanations 1 TRUE ONE FOUND
+  LOWTYCFHBZAGKSEMNDPQJXVURI [there never where child where stars] explanations 1 TRUE ONE FOUND
+  VHOIXBNMGSQWTYFEALDUCRPZKJ [while smile young tiger magic money] explanations 1 TRUE ONE FOUND
+  VHRGYTDPAUXFKEMJQZSLNBICWO [while field robot small scary uncle] explanations 1 TRUE ONE FOUND
+  LXZNAFWURJTBCHIYOEPSGKDMQV [their opens witch brave candy laugh] explanations 1 TRUE ONE FOUND
+6 words: 10 of 10 unwound to the true message only (true one found 10). total 30s
+7 words, 35 letters, meeting at letter 25
+  key 1: 40405884 pasts at letter 25, 1s
+  key 2: 7064402 pasts at letter 25, 0s
+  key 3: 738287 pasts at letter 25, 0s
+  key 4: 2722698 pasts at letter 25, 0s
+  key 5: 57668384 pasts at letter 25, 2s
+  beginnings sent down: 10000000000, kept 921, 368s
+  KAYHGEQRZWBCUTDSNPJMFIXOLV [opens looks gives smile until sleep robot] explanations 1 TRUE ONE FOUND
+  UWZSVKRIMFGJDTNBLHAQOEYXCP [beach angel ocean young uncle silly giant] explanations 1 TRUE ONE FOUND
+  ASZFJNQWEXPMTYLBCGIUDORKVH [comes scary tiger beach above child bunny] explanations 1 TRUE ONE FOUND
+  SPCZFHBWRKYTMNEDAGVJLUQIOX [opens above table walks maybe helps crown] explanations 1 TRUE ONE FOUND
+  FUWCRXQJDPBLAHIYKNVZSTMEGO [other apple funny mouse comes house laugh] explanations 1 TRUE ONE FOUND
+7 words: 5 of 5 unwound to the true message only (true one found 5). total 373s

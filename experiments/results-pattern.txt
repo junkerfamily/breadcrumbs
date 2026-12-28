@@ -1,0 +1,71 @@
+# Small key (10 letters, about 10% alike, 3 sets of personalities), 12 made-up words per list, every message
+always 3 letters | 1 words: 100.0% unwindable for certain
+always 3 letters | 2 words: 100.0% unwindable for certain
+always 3 letters | 3 words: 99.9% unwindable for certain
+always 3 letters | 4 words: 96.6% unwindable for certain
+always 3 letters | 5 words: 69.4% unwindable for certain
+any length, no pattern | 1 words: 100.0% unwindable for certain
+any length, no pattern | 2 words: 100.0% unwindable for certain
+any length, no pattern | 3 words: 96.2% unwindable for certain
+any length, no pattern | 4 words: 36.3% unwindable for certain
+any length, no pattern | 5 words: 0.1% unwindable for certain
+pattern 2,3,4 | 1 words: 100.0% unwindable for certain
+pattern 2,3,4 | 2 words: 100.0% unwindable for certain
+pattern 2,3,4 | 3 words: 99.5% unwindable for certain
+pattern 2,3,4 | 4 words: 97.3% unwindable for certain
+pattern 2,3,4 | 5 words: 70.2% unwindable for certain
+
+# 26-letter key, choosier letters (9% of pairs alike), 100 words of each length, pattern 5,6,7,5,6,7
+6 words, 36 letters, meeting at letter 29
+  key 1: 20365697 pasts at letter 29, 1s
+  key 2: 44830 pasts at letter 29, 0s
+  key 3: 415617 pasts at letter 29, 0s
+  key 4: 4182947 pasts at letter 29, 0s
+  key 5: 356794 pasts at letter 29, 0s
+  key 6: 886380 pasts at letter 29, 0s
+  key 7: 77 pasts at letter 29, 0s
+  key 8: 13416 pasts at letter 29, 0s
+  key 9: 278876 pasts at letter 29, 0s
+  key 10: 1541082 pasts at letter 29, 0s
+  key 11: 42537 pasts at letter 29, 0s
+  key 12: 99410 pasts at letter 29, 0s
+  key 13: 18454 pasts at letter 29, 0s
+  key 14: 1074192 pasts at letter 29, 0s
+  key 15: 4591044693 pasts at letter 29, 114s
+  key 16: 16899918 pasts at letter 29, 1s
+  key 17: 84990 pasts at letter 29, 0s
+  key 18: 20018 pasts at letter 29, 0s
+  key 19: 146472 pasts at letter 29, 0s
+  key 20: 4034393 pasts at letter 29, 0s
+  key 21: 46800 pasts at letter 29, 0s
+  key 22: 3575143 pasts at letter 29, 0s
+  key 23: 71754090 pasts at letter 29, 2s
+  key 24: 723653 pasts at letter 29, 0s
+  key 25: 6596 pasts at letter 29, 0s
+  beginnings sent down: 10000000000, kept 4464804, 400s
+  RFUCWSYVGMAEJLBHTQOKXDZNPI [world sleepy doorway climb parrot special] explanations 1 TRUE ONE FOUND
+  WQPYBMIJEZHDXSAOLVNFCUGKRT [walks bridge crossed river opened wizards] explanations 1 TRUE ONE FOUND
+  JABZSCIOTYRKENLGPXUMWVFQHD [climb wizard picture world little between] explanations 1 TRUE ONE FOUND
+  VPGFOXJUIZKNDTMAHCLREYQWSB [wants inside cookies small wooden thought] explanations 1 TRUE ONE FOUND
+  JEPLMFCZIWASKNBUXRVTYDHGOQ [laugh pencil dolphin ocean golden captain] explanations 1 TRUE ONE FOUND
+  GVHTWMQAYUZPDRSCNFEJKOIBLX [helps dragon pumpkin sweet letter smaller] explanations 1 TRUE ONE FOUND
+  SNRMEWPIJLXUADTFQVZKBHYCOG [ghost valley brother house parrot hundred] explanations 1 TRUE ONE FOUND
+  LXBINSKRUMCDYTZAQHWJVOPGEF [beach autumn magical found during against] explanations 1 TRUE ONE FOUND
+  DJKEHOCUSNLRYTFVXPQIMAWBGZ [water window because kitty beside blanket] explanations 1 TRUE ONE FOUND
+  XDYWUFTZVCHQNRALSKMEJIBOGP [cried gentle secrets funny wooden weather] explanations 1 TRUE ONE FOUND
+  ULDTYVAPRZWQKSGNJMIHOEFBCX [beach letter pointed funny spring deserts] explanations 1 TRUE ONE FOUND
+  RIHANWBMJFELSDTVUCZQYKGPOX [under walked pumpkin uncle wander hundred] explanations 1 TRUE ONE FOUND
+  OAHGLPCFTBQZXSKVUERDYJMINW [dream dragon forever there saddle perhaps] explanations 1 TRUE ONE FOUND
+  OZHMKVPREFJUBNYTQLWCIXSGAD [daddy smiled puzzles opens golden between] explanations 1 TRUE ONE FOUND
+  HCMIVLBWNUXSJEFRZGPOQDTYKA [robot saddle without happy called whistle] explanations 1 TRUE ONE FOUND
+  TDBLJEKFXWGYORSCHZIUMQNPAV [crumb turtle morning brave bridge soldier] explanations 1 TRUE ONE FOUND
+  YDLQPTRUBKVEJGFZMIHWOCSXAN [child hidden bravely river mother evening] explanations 1 TRUE ONE FOUND
+  OZIMHBLKEFJYGNPXDQRCTASUVW [found frozen doorway money planet dolphin] explanations 1 TRUE ONE FOUND
+  ITJMCVOZAYNGKSXQRPEBLFWHUD [beach wooden mansion quiet behind islands] explanations 1 TRUE ONE FOUND
+  XHWIGTYLSOVQDNBCMFJEKPRZAU [sings hungry smaller magic square kitchen] explanations 1 TRUE ONE FOUND
+  IQOLRSHKYVFMZDPNCWAGBJEUTX [never inside puzzles table puzzle carried] explanations 1 TRUE ONE FOUND
+  LOTGVMWZFESCJYURXPDNBHIQAK [world letter started music beside happily] explanations 1 TRUE ONE FOUND
+  CNUBOLGMQASKPDTJEXYZHRVWIF [gives parrot soldier brave inside excited] explanations 1 TRUE ONE FOUND
+  NOLGQDYTIHCEMRVZKXSWBAFJPU [young wanted evening bunny wizard brother] explanations 1 TRUE ONE FOUND
+  YQXAKGLJCFEDPSUTRBHIONMWZV [angel spider rockets lucky turtle islands] explanations 1 TRUE ONE FOUND
+6 words: 25 of 25 unwound to the true message only (true one found 25). total 576s

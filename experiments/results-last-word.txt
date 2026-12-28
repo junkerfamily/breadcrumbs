@@ -1,0 +1,7 @@
+# How many real 5-letter words could have been the last one, judging only by the last five letters? (three-word messages, no jumble, 8,633-word list before it was trimmed to 8,524)
+3 words: 11 messages | words ending in the middle letter, average 616 | words passing all five letters, average 1.9 (min 1, max 5) | only the true one 5 times | true one missed 0
+3 words: 6 messages | words ending in the middle letter, average 454 | words passing all five letters, average 5.0 (min 1, max 16) | only the true one 3 times | true one missed 0
+3 words: 8 messages | words ending in the middle letter, average 853 | words passing all five letters, average 2.5 (min 1, max 4) | only the true one 2 times | true one missed 0
+3 words: 8 messages | words ending in the middle letter, average 915 | words passing all five letters, average 2.4 (min 1, max 4) | only the true one 3 times | true one missed 0
+3 words: 6 messages | words ending in the middle letter, average 714 | words passing all five letters, average 3.0 (min 1, max 7) | only the true one 1 times | true one missed 0
+ALL: 39 messages, average 2.8 words pass, only the true one 14 times, true one never missed

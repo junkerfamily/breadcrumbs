@@ -1,0 +1,7 @@
+// Runs the page's own unwinder on random messages, with and without the jumble, and checks the true message is always found.
+require('../docs/mutate.js'); const fs = require('fs'), src = fs.readFileSync(__dirname + '/../docs/unwind.js', 'utf8').replace(/importScripts\(.*\);/, '');
+let got; globalThis.postMessage = m => got = m; const run = new Function('MK', src.replace('onmessage =', 'const go =') + '; return go;')(MK);
+const like = MK.likes(MK.people(), 'close', 5), L = i => String.fromCharCode(65 + i), send = (w, every) => [...w].reduce((k, c, i) => { const o = MK.down(k, c.charCodeAt(0) - 65, like); return every && (i + 1) % every === 0 ? MK.jumble(o) : o; }, MK.start());
+const seed = +(process.argv[2] || 0), rnd = n => Math.random() * n | 0, out = { tried: 0, trueFound: 0, onlyOne: 0 };
+if (seed === 0) for (const w of ['YVLNMW', 'YVNLMW']) for (const every of [0, 3, 1]) { run({ data: { key: send(w, every), len: 6, like, id: 1, every } }); console.log(w, 'jumble', every, '->', got.found.join(' '), (got.ms / 1000).toFixed(1) + 's'); }
+else { const t0 = Date.now(); while (Date.now() - t0 < 25000) { const len = 2 + rnd(5), every = [0, 1, 2, 3][rnd(4)], w = Array.from({ length: len }, () => L(rnd(26))).join(''); run({ data: { key: send(w, every), len, like, id: 1, every } }); out.tried++; out.trueFound += got.found.includes(w); out.onlyOne += got.found.length === 1; } console.log(JSON.stringify(out)); }

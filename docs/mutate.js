@@ -35,5 +35,8 @@ function before(key, like, move = 5) { // rings (starting from the middle letter
   const L = side(-1, mid), R = side(1, n - 1 - mid), out = []; for (const l of L) for (const r of R) out.push([x, ...r, ...[...l].reverse()]); return out;
 }
 const centre = (ring, p) => { const n = ring.length, mid = n >> 1, at = ring.indexOf(p); return Array.from({ length: n }, (_, i) => ring[((at + i - mid) % n + n) % n]); };
-globalThis.MK = { N, people, TESTS, likes, down, before, possible, centre, start: (n = N) => Array.from({ length: n }, (_, i) => i) };
+// ---- the smart jumble: cut the key in half and interleave the halves. Always the same move, so it can be undone exactly. ----
+function jumble(key) { const h = Math.ceil(key.length / 2), o = []; for (let i = 0; i < h; i++) { o.push(key[i]); if (h + i < key.length) o.push(key[h + i]); } return o; }
+const unjumble = key => [...key.filter((_, i) => i % 2 === 0), ...key.filter((_, i) => i % 2)];
+globalThis.MK = { N, jumble, unjumble, people, TESTS, likes, down, before, possible, centre, start: (n = N) => Array.from({ length: n }, (_, i) => i) };
 }

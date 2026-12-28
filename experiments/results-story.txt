@@ -2,3 +2,73 @@
 100 who x 100 did x 100 where: 1000000 sentences, 1000000 different keys, 0 clashes
 25 of 25 random one-sentence messages unwound to the true sentence only (14-pattern.c)
 the page's own personalities (47% alike): also 1,000,000 different keys, with no jumble, every 3 letters and every letter; the page's unwinder found only the true sentence for 189 of 189 random ones
+
+# two sentences (36 letters), 9% of pairs alike
+6 words, 36 letters, meeting at letter 29
+  key 1: 13861872 pasts at letter 29, 0s
+  key 2: 226866 pasts at letter 29, 0s
+  key 3: 237 pasts at letter 29, 0s
+  key 4: 9816 pasts at letter 29, 0s
+  key 5: 12060 pasts at letter 29, 0s
+  key 6: 414420 pasts at letter 29, 0s
+  key 7: 5046 pasts at letter 29, 0s
+  key 8: 664 pasts at letter 29, 0s
+  key 9: 5254 pasts at letter 29, 0s
+  key 10: 109502 pasts at letter 29, 0s
+  key 11: 6027359 pasts at letter 29, 0s
+  key 12: 404 pasts at letter 29, 0s
+  key 13: 22092 pasts at letter 29, 0s
+  key 14: 8 pasts at letter 29, 0s
+  key 15: 6767512 pasts at letter 29, 0s
+  key 16: 762 pasts at letter 29, 0s
+  key 17: 1777 pasts at letter 29, 0s
+  key 18: 205110 pasts at letter 29, 0s
+  key 19: 7910 pasts at letter 29, 0s
+  key 20: 5326 pasts at letter 29, 0s
+  key 21: 273154 pasts at letter 29, 0s
+  key 22: 1239392 pasts at letter 29, 0s
+  key 23: 241296 pasts at letter 29, 0s
+  key 24: 6439680 pasts at letter 29, 0s
+  key 25: 53791 pasts at letter 29, 0s
+  beginnings sent down: 10000000000, kept 51, 367s
+  SYKNBITDXQHAPLJEVRGFWUCOMZ [snake winked doorway snake rolled capital] explanations 1 TRUE ONE FOUND
+  FAZRXGHPVBLOQSKMEWIUNDYTCJ [robin hummed drawers lions jogged tunnels] explanations 1 TRUE ONE FOUND
+  QFKMIDUWBJORLSCEGYANHPTZVX [snail hugged country piggy peeked burrows] explanations 1 TRUE ONE FOUND
+  SKDAXQNIFVCBWYTHLURJOPMZGE [raven gulped seaside nurse walked faraway] explanations 1 TRUE ONE FOUND
+  SKPVQTMLZFARYNEJBGWXOUHICD [camel taught hideout aunty shrank kitchen] explanations 1 TRUE ONE FOUND
+  HIUCWTFOLAPVSKJNQBYGRZEMDX [daddy nodded balcony mayor sighed hammock] explanations 1 TRUE ONE FOUND
+  GQRVYWHNMEACBSXKZTJOUPIDLF [squid peeked valleys stork rolled heavens] explanations 1 TRUE ONE FOUND
+  ZVDGJIROUSCPYTANEBLQWXMHKF [moths pushed capital camel burned airport] explanations 1 TRUE ONE FOUND
+  DKHGMUNZOIBWJEFLPXYCAVQSTR [miner camped gardens hound fished nowhere] explanations 1 TRUE ONE FOUND
+  RBLHGJWUTNQKXSZYPAOFEIMDCV [moose fought marshes snake mopped tunnels] explanations 1 TRUE ONE FOUND
+  BWDTUXZICRPHSEJFNVQYGKAOML [miner warmed hammock judge pushed bonfire] explanations 1 TRUE ONE FOUND
+  FRLKUXEPOYVGQDTNMIZCWHABJS [coach gasped palaces lemur swayed orchard] explanations 1 TRUE ONE FOUND
+  GAHTRSPQLYVKMEJFBOZWDCINXU [buddy kicked volcano niece sobbed cottage] explanations 1 TRUE ONE FOUND
+  DFYLMHKUZNGVROSECJQATWXIBP [dwarf kicked montana whale tapped toronto] explanations 1 TRUE ONE FOUND
+  KFBVYOCZMIENQDTHALJWRGUPXS [genie dreamt prairie actor jumped iceland] explanations 1 TRUE ONE FOUND
+  KXMDWHOTYCBIJSUNRLFEGZPVAQ [stork swayed marshes buddy zapped tunnels] explanations 1 TRUE ONE FOUND
+  FJCHIQWNVPXTREMKSLBDOYZGAU [lions prayed morocco camel pulled terrace] explanations 1 TRUE ONE FOUND
+  QPZFLIWDYTXBUNKEGRCHAOVSJM [skunk soared highway enemy rushed kitchen] explanations 1 TRUE ONE FOUND
+  LZCRAWDUONJVXSMEQPFIHKTYBG [moose kicked college witch closed indoors] explanations 1 TRUE ONE FOUND
+  CEJKPMWUBDTYQSRVHOFINXAGZL [clown farmed lagoons hyena picked jungles] explanations 1 TRUE ONE FOUND
+  QEPUZJLCBDKMTYISORXFNGVHAW [goose waited hilltop coach dipped hallway] explanations 1 TRUE ONE FOUND
+  XDBJNQGFLMHCOPTIZSUEVRWKAY [lions worked germany groom helped hilltop] explanations 1 TRUE ONE FOUND
+  EKMCIWPGRZJXTDSFNHABLOUQVY [stork nodded paddock ducks taught ireland] explanations 1 TRUE ONE FOUND
+  XVFEJUNHKBRDLGCZYOMTQSIPAW [giant zapped caverns doggy opened iceberg] explanations 1 TRUE ONE FOUND
+  ICBEMRAQLUJYZDTHWVPOFKSNXG [guard kicked tunnels birds rinsed orchard] explanations 1 TRUE ONE FOUND
+6 words: 25 of 25 unwound to the true message only (true one found 25). total 369s
+
+# seven words, 41 letters: two sentences and one more who
+7 words, 41 letters, meeting at letter 29
+  key 1: 5125475 pasts at letter 29, 1s
+  key 2: 5858955 pasts at letter 29, 0s
+  key 3: 481026 pasts at letter 29, 0s
+  key 4: 105045 pasts at letter 29, 0s
+  key 5: 2719544 pasts at letter 29, 0s
+  beginnings sent down: 10000000000, kept 6, 354s
+  TYWSFZUICBPODRQNJEHAVXGLMK [otter pushed hideout bison melted jungles actor] explanations 1 TRUE ONE FOUND
+  JTMCYUWSIXHPKEFRDOLVGQANBZ [koala hummed kingdom crane gulped offices judge] explanations 1 TRUE ONE FOUND
+  RFKHJPYTGWVZNLBACEMIDQUSOX [lions parked trolley child yelled hideout troll] explanations 1 TRUE ONE FOUND
+  WHKGDOBZIQYRPNSMFEJUXATCVL [raven winked gateway ghost fished doorway raven] explanations 1 TRUE ONE FOUND
+  WUOCNEADFMJIQRBVYTZXHGPLKS [snail packed cabinet squid tipped kitchen tutor] explanations 1 TRUE ONE FOUND
+7 words: 5 of 5 unwound to the true message only (true one found 5). total 356s

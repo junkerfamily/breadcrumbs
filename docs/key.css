@@ -16,3 +16,4 @@
 #every{margin-right:auto}.panel .row{justify-content:flex-start}
 #word.wide{width:230px}#oops{color:#ffd45e;font-weight:600;margin:0 0 10px}#drops .gap{margin-left:22px}#funnel{max-width:760px;margin-top:18px}
 #slots{display:inline-flex;flex-wrap:wrap;gap:8px}#slots[hidden],#word[hidden]{display:none}
+.keyline code{display:block;font-weight:700;letter-spacing:.04em;overflow-wrap:anywhere}

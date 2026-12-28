@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why a whole story won’t fit</title>
+<meta name="claude:search" content="An interactive explainer that hides a sentence in the seating order of the 26 letters of the alphabet, then unwinds it. Type a message, watch letter guests reseat themselves, copy the key, and test which rules are reversible, where the room fills up and what filler can do. Raspberry party-room illustration with charts of measured experiments. Also known as a reversible compression, entropy coding or ANS demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header class="band wall">
+  <div class="in">
+    <h1>A whole sentence fits in the order of the alphabet. A whole story doesn’t.</h1>
+    <p class="lede">These 26 guests are always the same 26 letters. The message is only in who sits where. Drag the slider to unwind it. At every step the seating itself says who leaves next.</p>
+    <div id="room" aria-hidden="true"><svg id="bunting" viewBox="0 0 1200 60" preserveAspectRatio="none"></svg><div id="guests"></div></div>
+    <div class="panel">
+      <label class="grow">Your message<textarea id="msg" rows="2" maxlength="400" spellcheck="false">Follow the trail of crumbs and you will find the way home</textarea></label>
+      <div class="row">
+        <div class="seg" id="kind" role="group" aria-label="How well the guests know each other">
+          <button data-v="strangers">Strangers</button><button data-v="friends">Letter friends</button><button data-v="oldfriends">Word friends</button>
+        </div>
+        <button id="play" class="go">Unwind the room</button>
+      </div>
+      <input id="scrub" type="range" min="0" max="10" value="10" aria-label="How many arrivals are in the room">
+      <p id="line" aria-live="off"></p>
+      <div class="meter"><i id="fillbar"></i></div>
+      <p id="status"></p>
+      <div class="row" id="over" hidden>
+        <div class="seg" id="when" role="group" aria-label="When the room is full"><button data-v="more">Open another room</button><button data-v="cram">Cram them in anyway</button></div>
+        <div id="tabs" class="chips"></div>
+      </div>
+      <p id="back" hidden></p>
+      <div class="row key"><span>Key</span><code id="key"></code><button id="copy">Copy</button></div>
+      <details><summary>Read a key someone gave you</summary>
+        <div class="row"><input id="paste" type="text" maxlength="40" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="A key of 26 letters" placeholder="26 different letters"><output id="read"></output></div>
+      </details>
+    </div>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Sections"><a href="index.html">Back to Breadcrumbs</a><a href="#story">Dan’s idea</a><a href="#trick">The trick</a><a href="key.html">The mutating key</a><a href="#undo">What can be undone</a><a href="#full">When the room fills</a><a href="#ace">The ace</a><a href="#filler">Filler</a><a href="#friends">Q and U</a><a href="#song">One key, one song</a><a href="#dna">DNA</a><a href="#verdict">Verdict</a></nav>
+
+<main>
+<section class="band tint" id="story"><div class="in two">
+  <div>
+    <h2>Dan pictured the alphabet as a party</h2>
+    <p>For a long time Dan has carried around an idea called breadcrumbs. Change some data with a rule, and let the change itself leave a clue about which rule it was. Read the clue and you can undo the rule, then the one before it, all the way back to the start.</p>
+    <p>The eureka moment was a party room where every letter is a guest. Someone new walks in and the room reacts. Q is best friends with U, so U comes to stand at Q’s side. Z can’t stand Q and moves well away. Anyone who looks at the room can tell that Q must have arrived.</p>
+    <p>The big hope was that one small key could unravel a whole story, a song or even a video, the way a string of letters holds the code for a human body. It cost Dan some sleep. So here is the idea, tested, with the hard truth welcome either way.</p>
+    <p><a href="key.html" style="color:inherit;font-weight:700">See Dan’s mutating key</a>, where letters move toward or away from each newcomer. The rest of this page uses a simpler rule to find the limits that every version shares.</p>
+  </div>
+  <div id="scene"></div>
+</div></section>
+
+<section class="band" id="trick"><div class="in two">
+  <div>
+    <h2>Dan’s times-ten idea is the real mechanism</h2>
+    <p>Dan’s first example was a number. See 1230 and you suspect a times ten, because of the zero. Go one step further: multiply by ten and <em>add the new digit</em>. The last digit always says who arrived last, and dividing by ten puts the room back as it was.</p>
+    <p>With letters, multiply by 27 (26 letters and a space). The remainder is the breadcrumb. Unwinding runs backwards, so the end of the message goes in first and it all comes out in reading order. The big number becomes a seating order, because 26 guests can sit in 403,291,461,126,605,635,584,000,000 different ways and each way can stand for one number.</p>
+  </div>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band tint" id="undo"><div class="in">
+  <h2>Which party reactions can be undone?</h2>
+  <p>Six guests can sit in 720 ways. Each reaction was run on all 720. If two different rooms end up looking the same, nobody can say which one you started from. Pick a reaction to see it.</p>
+  <div class="two lab"><div id="rules"></div><div id="ex" aria-live="polite"></div></div>
+  <p class="find">A reversible rule turns 720 rooms into 720 rooms, so every room is a possible result. The room alone can never prove that the rule happened. A clue needs rooms that <em>could not</em> have occurred, and that means empty space.</p>
+</div></section>
+
+<section class="band" id="full"><div class="in">
+  <h2>Every guest who leaves a clue uses up the empty space</h2>
+  <p>Below are all 720 seatings of a six-guest room. Messages use three letters, so each new letter triples the number of possible stories. Six letters make 729 stories, nine more than there are seatings.</p>
+  <div class="row"><div class="seg" id="mode" role="group" aria-label="Which rules the party uses"><button data-v="random">Random party rules</button><button data-v="fresh">New rules every step</button><button data-v="filler">Party rules + filler</button><button data-v="tidy">Times three, add the letter</button></div><button id="reroll">Roll new rules</button></div>
+  <label class="stepper">Letters in the message: <b id="kOut">4</b><input id="k" type="range" min="0" max="6" value="4"></label>
+  <div id="grid" role="img" aria-label="Map of all 720 seatings"></div>
+  <p id="gridSay" class="find"></p>
+  <p class="key3"><span><i class="ok"></i>one story, can be unwound</span><span><i class="bad"></i>two or more stories, stuck</span><span><i></i>never used</span></p>
+</div></section>
+
+<section class="band tint" id="ace"><div class="in">
+  <h2>The ace in the hole: new rules at every step don’t add seats</h2>
+  <p>Dan’s ace was to use a different rule for the first change, the tenth and the Nth, to keep giving the room new life. So the small room got a completely new set of reversible rules for every letter at every step, one million times over. The chart counts how many different seatings the 729 stories reached. That count is the most stories you could ever tell apart.</p>
+  <div class="scroll"><svg id="hist" role="img" aria-label="Histogram of distinct rooms reached by one million random rulebooks, all below the ceiling of 720"></svg></div>
+  <div class="row"><button id="roll">Try 2,000 more rulebooks here</button><p id="rollSay">The best of the million reached 511. Keeping the same rules at every step did no better: also 511, with the same average of 458.</p></div>
+  <p class="find">Changing the rules moves stories to different seats. It can’t make a 721st seat. That isn’t a shortage of cleverness or computer speed: 729 stories into 720 rooms means some room holds two.</p>
+</div></section>
+
+<section class="band" id="filler"><div class="in two">
+  <div>
+    <h2>Dan’s filler idea works, right up to the last seat</h2>
+    <p>Dan saw that two histories could end in the same room, and had a fix: after each step, check that the room is unique, and if it isn’t, add filler until it is. In 3,000 parties out of 3,000 it gave 720 stories a seating of their own, which is every seating there is. The other nine had nowhere to go. Random rules without filler reach 458 on average.</p>
+    <p>Two costs come with it. The last seats need a lot of filler, up to 719 moves for one letter. And to check that a room is unique you need a guest book of every other possible story. That’s easy at 729 and impossible at 26 letters. The times-27 rule gets the same guarantee with no filler and no guest book.</p>
+  </div>
+  <div><h3>Average filler moves to find a free seat</h3><div class="bars" id="fill"></div><p class="note">3,000 simulated parties, last letter of six.</p></div>
+</div></section>
+
+<section class="band tint" id="friends"><div class="in two">
+  <div>
+    <h2>Q being best friends with U is what makes it compact</h2>
+    <p>If Q just came in, everyone expects U, so U should hardly disturb the room. A surprise like Z should disturb it a lot. Give each guest space according to how surprising they are, and far more of them fit.</p>
+    <p>This is also where changing the rules at each step pays off. The rule for the next letter depends on the letters before it. The room stays the same size, but the message gets smaller.</p>
+    <div class="row"><label for="after">After</label><select id="after"></select><span>the room expects</span></div>
+    <div class="bars" id="next"></div>
+  </div>
+  <div><h3>Letters that fit in one 26-guest room</h3><div class="bars" id="cap"></div><p class="note">First three rows: measured on 40 standard speech-test sentences the room wasn’t tuned for. In one room, 8 of the 40 fit whole. The sentence at the top is a friendly case, since the room knows most of its words. The last row assumes about 1 bit per letter, the order of magnitude Claude Shannon estimated for English in 1951.</p></div>
+</div></section>
+
+<section class="band night" id="song"><div class="in">
+  <h2>One key can unravel a whole song. You just don’t get to choose the song.</h2>
+  <p>This three-minute tune grew from the 26 letters in the room at the top. Same key, same song, every time. Swap two guests and a different song appears.</p>
+  <svg id="roll2" role="img" aria-label="Piano roll of the song grown from the key"></svg>
+  <div class="row"><button id="sing" class="go">Play it</button><button id="swap">Swap two guests</button><code id="skey"></code></div>
+  <p id="songSay"></p>
+  <p>The song isn’t stored in the key. The key picks one song out of the 403 septillion that this page’s song-writing program is able to write. If yours isn’t among them, no key leads to it. A streaming link works the same way: a few characters reach any track, because the music already sits at the other end.</p>
+</div></section>
+
+<section class="band" id="dna"><div class="in">
+  <h2>DNA is the best argument for Dan’s vision, and it plays by the same rules</h2>
+  <div class="six" id="six"></div>
+  <p class="wide">Three letters, six seatings, and each one means something. That is the whole trick at its smallest: the order carries the message. It’s also why Dan has always felt a pull toward DNA.</p>
+  <div class="two">
+    <div><p>DNA doesn’t hold a picture of a body. It holds a recipe, and a living cell already knows how to cook. That’s a small key plus a rich machine, just like the song above. Dan’s filler has a cousin here too: only 1 to 2% of our genome codes for proteins, and about 54% is repeated sequence, though some of the rest does real work as switches and structure.</p></div>
+    <div><p>But the recipe isn’t tiny. It is 3.055 billion letters long, about 764 megabytes, because nature needed that room. And engineers who store files in synthetic DNA do use a swap-it-out rule like Dan’s: a method called DNA Fountain checks each strand, rejects the troublesome ones and generates others.</p></div>
+  </div>
+  <h3>How many 26-guest rooms would it take?</h3>
+  <div class="bars" id="ladder"></div>
+  <p class="note">Each step right is ten times more. Text at 1 bit per letter, song as a 128 kbps MP3, film at 5 GB, genome at 2 bits per letter.</p>
+</div></section>
+
+<section class="band butter" id="verdict"><div class="in">
+  <h2>The verdict</h2>
+  <div class="two">
+    <div><h3>Dan was right</h3><ul>
+      <li><b>A reversible step can leave its own clue.</b> Random messages made 18,000 round trips, read back from the seating alone. No errors.</li>
+      <li><b>A sentence fits in 26 letters.</b> 18 characters if the guests are strangers, 57 for the friendly sentence at the top, about 30 for everyday English.</li>
+      <li><b>Filler gets you unstuck.</b> It used every seating there was.</li>
+      <li><b>Friendships matter.</b> Knowing that U follows Q is most of what compression is.</li>
+      <li><b>The first steps can say how long the message is.</b> This version doesn’t need it: the room is back in alphabetical order when everyone has left.</li></ul></div>
+    <div><h3>Dan can let this go</h3><ul>
+      <li><b>One small key for any story, song or film.</b> There are more stories than keys, so some would have to share. No rule, however strange or however late it is applied, changes that count.</li>
+      <li><b>Shrinking the result again and again.</b> A strong compressor was run on its own output. 14,327 bytes became 5,358, then 5,362, then 5,366. After the first pass there is nothing left to remove.</li></ul></div>
+  </div>
+  <p class="wide big">It wasn’t a waste of time. Dan got there from a party, and a researcher named Jarek Duda worked out the same mechanism, a single number that grows with every arrival and whose remainder names the last guest. It’s called asymmetric numeral systems, and it is in Zstandard, Apple’s LZFSE, JPEG XL, and CRAM, a format used to store DNA data.</p>
+  <p class="wide">So Dan can sleep well. The only way to fit more is to invite more guests (the order of a 52-card deck holds two and a half times as much), to know them better, or to keep more knowledge in the machine that reads the key.</p>
+  <p class="note">Sources: <a href="https://arxiv.org/abs/1311.2540">Duda, Asymmetric numeral systems</a>, <a href="https://en.wikipedia.org/wiki/Asymmetric_numeral_systems">where ANS is used</a>, <a href="https://en.wikipedia.org/wiki/CRAM_(file_format)">CRAM</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9186530/">the complete human genome</a>, <a href="https://en.wikipedia.org/wiki/Human_genome">protein-coding share</a>, <a href="https://www.biorxiv.org/content/10.1101/074237.full">DNA Fountain</a>, <a href="https://www.nokia.com/bell-labs/publications-and-media/publications/prediction-and-entropy-of-printed-english/">Shannon on English</a>.</p>
+</div></section>
+</main>
+<script src="words.js"></script><script src="engine.js"></script><script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

@@ -4,7 +4,7 @@ Can a message be hidden in the order of the 26 letters, and unwound again? How f
 
 Live at https://junkerfamily.github.io/breadcrumbs/
 
-- `docs/` is the whole website. Open `docs/index.html`, no build step.
+- `docs/` is the whole website. Open `docs/index.html`, no build step. `index.html` is the slide story, `key.html` the full workbench, `limits.html` why a whole story won't fit.
   - `engine.js`: the reversible party room (rANS on a number from 0 to 26!-1, shown as a seating order)
   - `words.js`: what the room knows about English
   - `app.js`, `style.css`: the page

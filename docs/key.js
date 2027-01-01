@@ -71,6 +71,7 @@ $('pick').onclick = () => { if (mode === 'story') return setMode('story', STORY.
 $('tryWords').onclick = () => { every = 5; setMode('words', START.words); $('back').scrollIntoView({ behavior: still ? 'auto' : 'smooth' }); $('unwind').click(); };
 $('tryStory').onclick = () => { setMode('story', START.story); $('back').scrollIntoView({ behavior: still ? 'auto' : 'smooth' }); $('unwind').click(); };
 $('agree').innerHTML = [['Any length, any order', 36], ['Agreed pattern of lengths', 97], ['Always the same length', 97]].map(([l, v]) => `<div${v < 50 ? ' class="hot"' : ''}><label>${l}</label><span><i style="width:calc((100% - 60px) * ${v / 100})"></i><b>${v}%</b></span></div>`).join('');
+$('first').innerHTML = [['No checking', 37], ['Check, 2 ways to say it', 61], ['Check, 4 ways to say it', 85], ['Check, 8 ways to say it', 98]].map(([l, v], i) => `<div${i ? '' : ' class="hot"'}><label>${l}</label><span><i style="width:calc((100% - 60px) * ${v / 100})"></i><b>${v}%</b></span></div>`).join('');
 $('reach').innerHTML = [['Any letters', 16], ['All 8,524 words', 30], ['3,000 words', 30], ['1,000 words', 40]].map(([l, v]) => `<div><label>${l}</label><span><i style="width:calc((100% - 100px) * ${v / 40})"></i><b>${v}${v > 16 ? ` (${v / 5} words)` : ''}</b></span></div>`).join('');
 // ---- personalities ----
 const TRAITS = ['Chews gum', 'Laughs loudly', 'Stays late', 'Likes dancing', 'Talks a lot', 'Loves cake', 'Tells jokes', 'Sings along', 'Wears hats', 'Shares snacks'];

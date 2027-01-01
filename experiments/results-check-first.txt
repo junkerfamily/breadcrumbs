@@ -1,0 +1,187 @@
+# 10-letter key (3,628,800 arrangements), move 2, every message. A key counts only if one idea explains it.
+# 5 and 6 letters checked against a separate JavaScript version (personality seed 26): unique, shuffle choice, guest book and same-ideas rows all identical.
+
+## personality seed 26
+1 letters | messages 10 | no checking: unique 10 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (5 ideas) 4 ways 100.00% (2 ideas) 8 ways 100.00% (1 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (10) | choice of 4 100.00% (10)
+   guest book: 1 shuffle 100.00% (10) 2 shuffles 100.00% (10) 4 shuffles 100.00% (10)
+   same 5 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+2 letters | messages 100 | no checking: unique 100 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (50 ideas) 4 ways 100.00% (25 ideas) 8 ways 100.00% (12 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (100) | choice of 4 100.00% (100)
+   guest book: 1 shuffle 100.00% (100) 2 shuffles 100.00% (100) 4 shuffles 100.00% (100)
+   same 25 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+3 letters | messages 1000 | no checking: unique 1000 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (500 ideas) 4 ways 100.00% (250 ideas) 8 ways 100.00% (125 ideas)
+   shuffle:  only every 3 100.00% only every 2 99.80% only every 1 100.00% | choice of 2 100.00% (1000) | choice of 4 100.00% (1000)
+   guest book: 1 shuffle 100.00% (1000) 2 shuffles 100.00% (1000) 4 shuffles 100.00% (1000)
+   same 125 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+4 letters | messages 10000 | no checking: unique 9743 (97.43%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (5000 ideas) 4 ways 100.00% (2500 ideas) 8 ways 100.00% (1250 ideas)
+   shuffle:  only every 3 99.09% only every 2 98.72% only every 1 99.34% | choice of 2 99.89% (9989) | choice of 4 100.00% (10000)
+   guest book: 1 shuffle 98.67% (9867) 2 shuffles 99.99% (9999) 4 shuffles 100.00% (10000)
+   same 625 ideas: two letters each and checking 100.00%, one letter each and no checking 97.12%
+5 letters | messages 100000 | no checking: unique 86063 (86.06%) | clashes healed later 0 | clashes that began earlier 18.4%
+   rewording: 2 ways 98.01% (49004 ideas) 4 ways 99.96% (24991 ideas) 8 ways 100.00% (12500 ideas)
+   shuffle:  only every 3 90.00% only every 2 90.45% only every 1 91.01% | choice of 2 95.74% (95738) | choice of 4 99.63% (99632)
+   guest book: 1 shuffle 92.69% (92688) 2 shuffles 99.47% (99467) 4 shuffles 100.00% (100000)
+   same 3125 ideas: two letters each and checking 100.00%, one letter each and no checking 93.34%
+6 letters | messages 1000000 | no checking: unique 373860 (37.39%) | clashes healed later 0 | clashes that began earlier 22.3%
+   rewording: 2 ways 60.85% (304252 ideas) 4 ways 84.65% (211622 ideas) 8 ways 97.68% (122102 ideas)
+   shuffle:  only every 3 39.95% only every 2 41.28% only every 1 43.03% | choice of 2 53.98% (539781) | choice of 4 47.43% (474315)
+   guest book: 1 shuffle 60.80% (607983) 2 shuffles 88.45% (884482) 4 shuffles 97.89% (978938)
+   same 15625 ideas: two letters each and checking 100.00%, one letter each and no checking 87.67%
+7 letters | messages 10000000 | no checking: unique 173397 (1.73%) | clashes healed later 0 | clashes that began earlier 63.7%
+   rewording: 2 ways 3.44% (171893 ideas) 4 ways 6.76% (168969 ideas) 8 ways 13.06% (163229 ideas)
+   shuffle:  only every 3 1.47% only every 2 1.43% only every 1 1.37% | choice of 2 0.42% (41949) | choice of 4 0.82% (81861)
+   guest book: 1 shuffle 13.90% (1390364) 2 shuffles 15.31% (1531321) 4 shuffles 23.75% (2374801)
+   same 78125 ideas: two letters each and checking 82.95%, one letter each and no checking 74.03%
+
+## personality seed 1
+1 letters | messages 10 | no checking: unique 10 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (5 ideas) 4 ways 100.00% (2 ideas) 8 ways 100.00% (1 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (10) | choice of 4 100.00% (10)
+   guest book: 1 shuffle 100.00% (10) 2 shuffles 100.00% (10) 4 shuffles 100.00% (10)
+   same 5 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+2 letters | messages 100 | no checking: unique 100 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (50 ideas) 4 ways 100.00% (25 ideas) 8 ways 100.00% (12 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (100) | choice of 4 100.00% (100)
+   guest book: 1 shuffle 100.00% (100) 2 shuffles 100.00% (100) 4 shuffles 100.00% (100)
+   same 25 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+3 letters | messages 1000 | no checking: unique 1000 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (500 ideas) 4 ways 100.00% (250 ideas) 8 ways 100.00% (125 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (1000) | choice of 4 100.00% (1000)
+   guest book: 1 shuffle 100.00% (1000) 2 shuffles 100.00% (1000) 4 shuffles 100.00% (1000)
+   same 125 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+4 letters | messages 10000 | no checking: unique 9828 (98.28%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 99.98% (4999 ideas) 4 ways 100.00% (2500 ideas) 8 ways 100.00% (1250 ideas)
+   shuffle:  only every 3 99.18% only every 2 98.92% only every 1 98.90% | choice of 2 99.90% (9990) | choice of 4 100.00% (10000)
+   guest book: 1 shuffle 99.13% (9913) 2 shuffles 100.00% (10000) 4 shuffles 100.00% (10000)
+   same 625 ideas: two letters each and checking 100.00%, one letter each and no checking 99.36%
+5 letters | messages 100000 | no checking: unique 86086 (86.09%) | clashes healed later 0 | clashes that began earlier 12.4%
+   rewording: 2 ways 98.13% (49065 ideas) 4 ways 99.98% (24995 ideas) 8 ways 100.00% (12500 ideas)
+   shuffle:  only every 3 89.43% only every 2 89.45% only every 1 89.83% | choice of 2 95.08% (95080) | choice of 4 99.55% (99552)
+   guest book: 1 shuffle 92.70% (92703) 2 shuffles 99.41% (99410) 4 shuffles 100.00% (99998)
+   same 3125 ideas: two letters each and checking 100.00%, one letter each and no checking 97.63%
+6 letters | messages 1000000 | no checking: unique 351996 (35.20%) | clashes healed later 0 | clashes that began earlier 21.5%
+   rewording: 2 ways 58.01% (290063 ideas) 4 ways 82.42% (206054 ideas) 8 ways 96.93% (121160 ideas)
+   shuffle:  only every 3 37.45% only every 2 38.89% only every 1 41.00% | choice of 2 51.28% (512771) | choice of 4 45.32% (453231)
+   guest book: 1 shuffle 58.81% (588123) 2 shuffles 86.95% (869478) 4 shuffles 97.29% (972873)
+   same 15625 ideas: two letters each and checking 100.00%, one letter each and no checking 91.35%
+7 letters | messages 10000000 | no checking: unique 168482 (1.68%) | clashes healed later 0 | clashes that began earlier 65.9%
+   rewording: 2 ways 3.34% (167021 ideas) 4 ways 6.57% (164289 ideas) 8 ways 12.71% (158840 ideas)
+   shuffle:  only every 3 1.37% only every 2 1.32% only every 1 1.22% | choice of 2 0.38% (38138) | choice of 4 0.80% (79560)
+   guest book: 1 shuffle 13.06% (1306268) 2 shuffles 14.58% (1458413) 4 shuffles 22.89% (2289254)
+   same 78125 ideas: two letters each and checking 81.14%, one letter each and no checking 72.30%
+
+## personality seed 2
+1 letters | messages 10 | no checking: unique 10 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (5 ideas) 4 ways 100.00% (2 ideas) 8 ways 100.00% (1 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (10) | choice of 4 100.00% (10)
+   guest book: 1 shuffle 100.00% (10) 2 shuffles 100.00% (10) 4 shuffles 100.00% (10)
+   same 5 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+2 letters | messages 100 | no checking: unique 100 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (50 ideas) 4 ways 100.00% (25 ideas) 8 ways 100.00% (12 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (100) | choice of 4 100.00% (100)
+   guest book: 1 shuffle 100.00% (100) 2 shuffles 100.00% (100) 4 shuffles 100.00% (100)
+   same 25 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+3 letters | messages 1000 | no checking: unique 990 (99.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (500 ideas) 4 ways 100.00% (250 ideas) 8 ways 100.00% (125 ideas)
+   shuffle:  only every 3 99.00% only every 2 99.80% only every 1 99.80% | choice of 2 99.00% (990) | choice of 4 100.00% (1000)
+   guest book: 1 shuffle 99.50% (995) 2 shuffles 100.00% (1000) 4 shuffles 100.00% (1000)
+   same 125 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+4 letters | messages 10000 | no checking: unique 9662 (96.62%) | clashes healed later 0 | clashes that began earlier 29.6%
+   rewording: 2 ways 99.88% (4994 ideas) 4 ways 100.00% (2500 ideas) 8 ways 100.00% (1250 ideas)
+   shuffle:  only every 3 98.17% only every 2 98.80% only every 1 99.12% | choice of 2 98.93% (9893) | choice of 4 99.98% (9998)
+   guest book: 1 shuffle 98.30% (9830) 2 shuffles 100.00% (10000) 4 shuffles 100.00% (10000)
+   same 625 ideas: two letters each and checking 100.00%, one letter each and no checking 99.68%
+5 letters | messages 100000 | no checking: unique 83632 (83.63%) | clashes healed later 0 | clashes that began earlier 20.7%
+   rewording: 2 ways 97.24% (48620 ideas) 4 ways 99.94% (24986 ideas) 8 ways 100.00% (12500 ideas)
+   shuffle:  only every 3 87.36% only every 2 89.29% only every 1 89.89% | choice of 2 93.53% (93531) | choice of 4 99.44% (99439)
+   guest book: 1 shuffle 91.34% (91339) 2 shuffles 99.25% (99250) 4 shuffles 100.00% (99999)
+   same 3125 ideas: two letters each and checking 100.00%, one letter each and no checking 96.35%
+6 letters | messages 1000000 | no checking: unique 318706 (31.87%) | clashes healed later 0 | clashes that began earlier 24.0%
+   rewording: 2 ways 53.63% (268153 ideas) 4 ways 78.52% (196303 ideas) 8 ways 95.41% (119267 ideas)
+   shuffle:  only every 3 34.17% only every 2 36.39% only every 1 39.11% | choice of 2 47.73% (477269) | choice of 4 41.42% (414230)
+   guest book: 1 shuffle 56.02% (560205) 2 shuffles 85.30% (853014) 4 shuffles 96.68% (966790)
+   same 15625 ideas: two letters each and checking 100.00%, one letter each and no checking 89.91%
+7 letters | messages 10000000 | no checking: unique 147681 (1.48%) | clashes healed later 0 | clashes that began earlier 69.2%
+   rewording: 2 ways 2.93% (146559 ideas) 4 ways 5.78% (144402 ideas) 8 ways 11.23% (140329 ideas)
+   shuffle:  only every 3 1.09% only every 2 1.03% only every 1 0.95% | choice of 2 0.33% (32525) | choice of 4 0.67% (66869)
+   guest book: 1 shuffle 11.90% (1190407) 2 shuffles 13.37% (1336964) 4 shuffles 21.52% (2151964)
+   same 78125 ideas: two letters each and checking 78.49%, one letter each and no checking 69.91%
+
+## personality seed 3
+1 letters | messages 10 | no checking: unique 10 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (5 ideas) 4 ways 100.00% (2 ideas) 8 ways 100.00% (1 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (10) | choice of 4 100.00% (10)
+   guest book: 1 shuffle 100.00% (10) 2 shuffles 100.00% (10) 4 shuffles 100.00% (10)
+   same 5 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+2 letters | messages 100 | no checking: unique 100 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (50 ideas) 4 ways 100.00% (25 ideas) 8 ways 100.00% (12 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (100) | choice of 4 100.00% (100)
+   guest book: 1 shuffle 100.00% (100) 2 shuffles 100.00% (100) 4 shuffles 100.00% (100)
+   same 25 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+3 letters | messages 1000 | no checking: unique 979 (97.90%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (500 ideas) 4 ways 100.00% (250 ideas) 8 ways 100.00% (125 ideas)
+   shuffle:  only every 3 97.90% only every 2 100.00% only every 1 100.00% | choice of 2 97.90% (979) | choice of 4 100.00% (1000)
+   guest book: 1 shuffle 98.90% (989) 2 shuffles 99.90% (999) 4 shuffles 100.00% (1000)
+   same 125 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+4 letters | messages 10000 | no checking: unique 9543 (95.43%) | clashes healed later 0 | clashes that began earlier 46.0%
+   rewording: 2 ways 99.72% (4986 ideas) 4 ways 100.00% (2500 ideas) 8 ways 100.00% (1250 ideas)
+   shuffle:  only every 3 97.22% only every 2 98.49% only every 1 98.76% | choice of 2 97.81% (9781) | choice of 4 100.00% (10000)
+   guest book: 1 shuffle 97.59% (9759) 2 shuffles 99.87% (9987) 4 shuffles 100.00% (10000)
+   same 625 ideas: two letters each and checking 100.00%, one letter each and no checking 99.68%
+5 letters | messages 100000 | no checking: unique 82935 (82.94%) | clashes healed later 0 | clashes that began earlier 26.8%
+   rewording: 2 ways 97.00% (48500 ideas) 4 ways 99.91% (24978 ideas) 8 ways 100.00% (12500 ideas)
+   shuffle:  only every 3 87.22% only every 2 89.11% only every 1 89.82% | choice of 2 93.15% (93153) | choice of 4 99.49% (99492)
+   guest book: 1 shuffle 90.80% (90798) 2 shuffles 99.15% (99149) 4 shuffles 100.00% (99996)
+   same 3125 ideas: two letters each and checking 100.00%, one letter each and no checking 95.26%
+6 letters | messages 1000000 | no checking: unique 334818 (33.48%) | clashes healed later 0 | clashes that began earlier 25.7%
+   rewording: 2 ways 55.75% (278760 ideas) 4 ways 80.46% (201160 ideas) 8 ways 96.17% (120209 ideas)
+   shuffle:  only every 3 35.56% only every 2 37.65% only every 1 39.60% | choice of 2 49.11% (491108) | choice of 4 43.34% (433435)
+   guest book: 1 shuffle 57.40% (573965) 2 shuffles 85.95% (859487) 4 shuffles 97.13% (971349)
+   same 15625 ideas: two letters each and checking 100.00%, one letter each and no checking 87.65%
+7 letters | messages 10000000 | no checking: unique 138692 (1.39%) | clashes healed later 0 | clashes that began earlier 67.5%
+   rewording: 2 ways 2.75% (137717 ideas) 4 ways 5.43% (135793 ideas) 8 ways 10.56% (132050 ideas)
+   shuffle:  only every 3 1.16% only every 2 1.08% only every 1 1.02% | choice of 2 0.35% (35154) | choice of 4 0.70% (69880)
+   guest book: 1 shuffle 12.38% (1238292) 2 shuffles 13.69% (1369084) 4 shuffles 21.77% (2177026)
+   same 78125 ideas: two letters each and checking 77.53%, one letter each and no checking 68.61%
+
+## personality seed 4
+1 letters | messages 10 | no checking: unique 10 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (5 ideas) 4 ways 100.00% (2 ideas) 8 ways 100.00% (1 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (10) | choice of 4 100.00% (10)
+   guest book: 1 shuffle 100.00% (10) 2 shuffles 100.00% (10) 4 shuffles 100.00% (10)
+   same 5 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+2 letters | messages 100 | no checking: unique 100 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (50 ideas) 4 ways 100.00% (25 ideas) 8 ways 100.00% (12 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (100) | choice of 4 100.00% (100)
+   guest book: 1 shuffle 100.00% (100) 2 shuffles 100.00% (100) 4 shuffles 100.00% (100)
+   same 25 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+3 letters | messages 1000 | no checking: unique 1000 (100.00%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 100.00% (500 ideas) 4 ways 100.00% (250 ideas) 8 ways 100.00% (125 ideas)
+   shuffle:  only every 3 100.00% only every 2 100.00% only every 1 100.00% | choice of 2 100.00% (1000) | choice of 4 100.00% (1000)
+   guest book: 1 shuffle 100.00% (1000) 2 shuffles 100.00% (1000) 4 shuffles 100.00% (1000)
+   same 125 ideas: two letters each and checking 100.00%, one letter each and no checking 100.00%
+4 letters | messages 10000 | no checking: unique 9832 (98.32%) | clashes healed later 0 | clashes that began earlier 0.0%
+   rewording: 2 ways 99.96% (4998 ideas) 4 ways 100.00% (2500 ideas) 8 ways 100.00% (1250 ideas)
+   shuffle:  only every 3 98.67% only every 2 99.00% only every 1 99.14% | choice of 2 99.73% (9973) | choice of 4 100.00% (10000)
+   guest book: 1 shuffle 99.16% (9916) 2 shuffles 99.98% (9998) 4 shuffles 100.00% (10000)
+   same 625 ideas: two letters each and checking 100.00%, one letter each and no checking 98.40%
+5 letters | messages 100000 | no checking: unique 85632 (85.63%) | clashes healed later 0 | clashes that began earlier 11.7%
+   rewording: 2 ways 97.99% (48994 ideas) 4 ways 99.97% (24992 ideas) 8 ways 100.00% (12500 ideas)
+   shuffle:  only every 3 88.07% only every 2 89.77% only every 1 90.36% | choice of 2 94.41% (94408) | choice of 4 99.51% (99511)
+   guest book: 1 shuffle 92.47% (92470) 2 shuffles 99.28% (99275) 4 shuffles 100.00% (99998)
+   same 3125 ideas: two letters each and checking 100.00%, one letter each and no checking 96.96%
+6 letters | messages 1000000 | no checking: unique 335614 (33.56%) | clashes healed later 0 | clashes that began earlier 21.6%
+   rewording: 2 ways 55.83% (279159 ideas) 4 ways 80.48% (201206 ideas) 8 ways 96.19% (120241 ideas)
+   shuffle:  only every 3 35.56% only every 2 37.70% only every 1 40.27% | choice of 2 49.45% (494494) | choice of 4 43.37% (433714)
+   guest book: 1 shuffle 57.48% (574769) 2 shuffles 86.17% (861705) 4 shuffles 97.09% (970924)
+   same 15625 ideas: two letters each and checking 100.00%, one letter each and no checking 91.31%
+7 letters | messages 10000000 | no checking: unique 154623 (1.55%) | clashes healed later 0 | clashes that began earlier 67.5%
+   rewording: 2 ways 3.07% (153390 ideas) 4 ways 6.04% (151000 ideas) 8 ways 11.71% (146404 ideas)
+   shuffle:  only every 3 1.19% only every 2 1.12% only every 1 1.04% | choice of 2 0.33% (32814) | choice of 4 0.71% (71037)
+   guest book: 1 shuffle 12.40% (1240246) 2 shuffles 13.90% (1389898) 4 shuffles 22.16% (2216326)
+   same 78125 ideas: two letters each and checking 79.90%, one letter each and no checking 75.00%

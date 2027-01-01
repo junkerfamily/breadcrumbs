@@ -1,0 +1,323 @@
+# Two letters per meaning and a check for uniqueness ('t'), against one letter per meaning ('o'), any letter ('a'), and a choice in the first two spots only ('tta...')
+# Keys of 8, 10 and 12 letters, move 2, every message. The 'a' rows for 10 letters match results-check-first.txt exactly (seeds 26, 1, 2).
+
+## key 8, personality seed 26
+key 8 | tttttttt | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | tttttttt | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | tttttttt | 3 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0127
+key 8 | tttttttt | 4 letters | ideas 256 | sendable 100.0000% | failed 0 | messages per key 0.1016
+key 8 | tttttttt | 5 letters | ideas 1024 | sendable 99.5117% | failed 5 | messages per key 0.8127
+key 8 | tttttttt | 6 letters | ideas 4096 | sendable 8.7891% | failed 3736 | messages per key 6.5016
+key 8 | tttttttt | 7 letters | ideas 16384 | sendable 0.0000% | failed 16384 | messages per key 52.0127
+key 8 | tttttttt | 8 letters | ideas 65536 | sendable 0.0000% | failed 65536 | messages per key 416.1016
+
+## key 8, personality seed 26
+key 8 | oooooooooo | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0001
+key 8 | oooooooooo | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0004
+key 8 | oooooooooo | 3 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | oooooooooo | 4 letters | ideas 256 | sendable 93.7500% | failed 16 | messages per key 0.0063
+key 8 | oooooooooo | 5 letters | ideas 1024 | sendable 84.6680% | failed 157 | messages per key 0.0254
+key 8 | oooooooooo | 6 letters | ideas 4096 | sendable 67.9443% | failed 1313 | messages per key 0.1016
+key 8 | oooooooooo | 7 letters | ideas 16384 | sendable 29.2053% | failed 11599 | messages per key 0.4063
+key 8 | oooooooooo | 8 letters | ideas 65536 | sendable 3.0319% | failed 63549 | messages per key 1.6254
+key 8 | oooooooooo | 9 letters | ideas 262144 | sendable 0.0397% | failed 262040 | messages per key 6.5016
+key 8 | oooooooooo | 10 letters | ideas 1048576 | sendable 0.0006% | failed 1048570 | messages per key 26.0063
+
+## key 8, personality seed 26
+key 8 | ttaaaaaa | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | ttaaaaaa | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | ttaaaaaa | 3 letters | ideas 128 | sendable 100.0000% | failed 0 | messages per key 0.0127
+key 8 | ttaaaaaa | 4 letters | ideas 1024 | sendable 99.6094% | failed 4 | messages per key 0.1016
+key 8 | ttaaaaaa | 5 letters | ideas 8192 | sendable 76.4648% | failed 1928 | messages per key 0.8127
+key 8 | ttaaaaaa | 6 letters | ideas 65536 | sendable 0.7599% | failed 65038 | messages per key 6.5016
+key 8 | ttaaaaaa | 7 letters | ideas 524288 | sendable 0.0000% | failed 524288 | messages per key 52.0127
+key 8 | ttaaaaaa | 8 letters | ideas 4194304 | sendable 0.0000% | failed 4194304 | messages per key 416.1016
+
+## key 8, personality seed 26
+key 8 | aaaaaaaa | 1 letters | ideas 8 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | aaaaaaaa | 2 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | aaaaaaaa | 3 letters | ideas 512 | sendable 90.6250% | failed 48 | messages per key 0.0127
+key 8 | aaaaaaaa | 4 letters | ideas 4096 | sendable 76.9531% | failed 944 | messages per key 0.1016
+key 8 | aaaaaaaa | 5 letters | ideas 32768 | sendable 30.6427% | failed 22727 | messages per key 0.8127
+key 8 | aaaaaaaa | 6 letters | ideas 262144 | sendable 0.1900% | failed 261646 | messages per key 6.5016
+key 8 | aaaaaaaa | 7 letters | ideas 2097152 | sendable 0.0000% | failed 2097152 | messages per key 52.0127
+key 8 | aaaaaaaa | 8 letters | ideas 16777216 | sendable 0.0000% | failed 16777216 | messages per key 416.1016
+
+## key 8, personality seed 1
+key 8 | tttttttt | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | tttttttt | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | tttttttt | 3 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0127
+key 8 | tttttttt | 4 letters | ideas 256 | sendable 100.0000% | failed 0 | messages per key 0.1016
+key 8 | tttttttt | 5 letters | ideas 1024 | sendable 100.0000% | failed 0 | messages per key 0.8127
+key 8 | tttttttt | 6 letters | ideas 4096 | sendable 8.1299% | failed 3763 | messages per key 6.5016
+key 8 | tttttttt | 7 letters | ideas 16384 | sendable 0.0000% | failed 16384 | messages per key 52.0127
+key 8 | tttttttt | 8 letters | ideas 65536 | sendable 0.0000% | failed 65536 | messages per key 416.1016
+
+## key 8, personality seed 1
+key 8 | oooooooooo | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0001
+key 8 | oooooooooo | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0004
+key 8 | oooooooooo | 3 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | oooooooooo | 4 letters | ideas 256 | sendable 100.0000% | failed 0 | messages per key 0.0063
+key 8 | oooooooooo | 5 letters | ideas 1024 | sendable 91.2109% | failed 90 | messages per key 0.0254
+key 8 | oooooooooo | 6 letters | ideas 4096 | sendable 70.6543% | failed 1202 | messages per key 0.1016
+key 8 | oooooooooo | 7 letters | ideas 16384 | sendable 28.9124% | failed 11647 | messages per key 0.4063
+key 8 | oooooooooo | 8 letters | ideas 65536 | sendable 2.6688% | failed 63787 | messages per key 1.6254
+key 8 | oooooooooo | 9 letters | ideas 262144 | sendable 0.0374% | failed 262046 | messages per key 6.5016
+key 8 | oooooooooo | 10 letters | ideas 1048576 | sendable 0.0002% | failed 1048574 | messages per key 26.0063
+
+## key 8, personality seed 1
+key 8 | ttaaaaaa | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | ttaaaaaa | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | ttaaaaaa | 3 letters | ideas 128 | sendable 100.0000% | failed 0 | messages per key 0.0127
+key 8 | ttaaaaaa | 4 letters | ideas 1024 | sendable 100.0000% | failed 0 | messages per key 0.1016
+key 8 | ttaaaaaa | 5 letters | ideas 8192 | sendable 81.1646% | failed 1543 | messages per key 0.8127
+key 8 | ttaaaaaa | 6 letters | ideas 65536 | sendable 0.7355% | failed 65054 | messages per key 6.5016
+key 8 | ttaaaaaa | 7 letters | ideas 524288 | sendable 0.0000% | failed 524288 | messages per key 52.0127
+key 8 | ttaaaaaa | 8 letters | ideas 4194304 | sendable 0.0000% | failed 4194304 | messages per key 416.1016
+
+## key 8, personality seed 1
+key 8 | aaaaaaaa | 1 letters | ideas 8 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | aaaaaaaa | 2 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | aaaaaaaa | 3 letters | ideas 512 | sendable 99.6094% | failed 2 | messages per key 0.0127
+key 8 | aaaaaaaa | 4 letters | ideas 4096 | sendable 89.0625% | failed 448 | messages per key 0.1016
+key 8 | aaaaaaaa | 5 letters | ideas 32768 | sendable 33.0261% | failed 21946 | messages per key 0.8127
+key 8 | aaaaaaaa | 6 letters | ideas 262144 | sendable 0.1839% | failed 261662 | messages per key 6.5016
+key 8 | aaaaaaaa | 7 letters | ideas 2097152 | sendable 0.0000% | failed 2097152 | messages per key 52.0127
+key 8 | aaaaaaaa | 8 letters | ideas 16777216 | sendable 0.0000% | failed 16777216 | messages per key 416.1016
+
+## key 8, personality seed 2
+key 8 | tttttttt | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | tttttttt | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | tttttttt | 3 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0127
+key 8 | tttttttt | 4 letters | ideas 256 | sendable 100.0000% | failed 0 | messages per key 0.1016
+key 8 | tttttttt | 5 letters | ideas 1024 | sendable 99.9023% | failed 1 | messages per key 0.8127
+key 8 | tttttttt | 6 letters | ideas 4096 | sendable 8.5938% | failed 3744 | messages per key 6.5016
+key 8 | tttttttt | 7 letters | ideas 16384 | sendable 0.0000% | failed 16384 | messages per key 52.0127
+key 8 | tttttttt | 8 letters | ideas 65536 | sendable 0.0000% | failed 65536 | messages per key 416.1016
+
+## key 8, personality seed 2
+key 8 | oooooooooo | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0001
+key 8 | oooooooooo | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0004
+key 8 | oooooooooo | 3 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | oooooooooo | 4 letters | ideas 256 | sendable 100.0000% | failed 0 | messages per key 0.0063
+key 8 | oooooooooo | 5 letters | ideas 1024 | sendable 90.8203% | failed 94 | messages per key 0.0254
+key 8 | oooooooooo | 6 letters | ideas 4096 | sendable 68.7744% | failed 1279 | messages per key 0.1016
+key 8 | oooooooooo | 7 letters | ideas 16384 | sendable 28.3020% | failed 11747 | messages per key 0.4063
+key 8 | oooooooooo | 8 letters | ideas 65536 | sendable 2.6794% | failed 63780 | messages per key 1.6254
+key 8 | oooooooooo | 9 letters | ideas 262144 | sendable 0.0278% | failed 262071 | messages per key 6.5016
+key 8 | oooooooooo | 10 letters | ideas 1048576 | sendable 0.0002% | failed 1048574 | messages per key 26.0063
+
+## key 8, personality seed 2
+key 8 | ttaaaaaa | 1 letters | ideas 4 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | ttaaaaaa | 2 letters | ideas 16 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | ttaaaaaa | 3 letters | ideas 128 | sendable 100.0000% | failed 0 | messages per key 0.0127
+key 8 | ttaaaaaa | 4 letters | ideas 1024 | sendable 99.9023% | failed 1 | messages per key 0.1016
+key 8 | ttaaaaaa | 5 letters | ideas 8192 | sendable 76.7090% | failed 1908 | messages per key 0.8127
+key 8 | ttaaaaaa | 6 letters | ideas 65536 | sendable 0.7996% | failed 65012 | messages per key 6.5016
+key 8 | ttaaaaaa | 7 letters | ideas 524288 | sendable 0.0000% | failed 524288 | messages per key 52.0127
+key 8 | ttaaaaaa | 8 letters | ideas 4194304 | sendable 0.0000% | failed 4194304 | messages per key 416.1016
+
+## key 8, personality seed 2
+key 8 | aaaaaaaa | 1 letters | ideas 8 | sendable 100.0000% | failed 0 | messages per key 0.0002
+key 8 | aaaaaaaa | 2 letters | ideas 64 | sendable 100.0000% | failed 0 | messages per key 0.0016
+key 8 | aaaaaaaa | 3 letters | ideas 512 | sendable 96.8750% | failed 16 | messages per key 0.0127
+key 8 | aaaaaaaa | 4 letters | ideas 4096 | sendable 83.5449% | failed 674 | messages per key 0.1016
+key 8 | aaaaaaaa | 5 letters | ideas 32768 | sendable 31.2317% | failed 22534 | messages per key 0.8127
+key 8 | aaaaaaaa | 6 letters | ideas 262144 | sendable 0.2010% | failed 261617 | messages per key 6.5016
+key 8 | aaaaaaaa | 7 letters | ideas 2097152 | sendable 0.0000% | failed 2097152 | messages per key 52.0127
+key 8 | aaaaaaaa | 8 letters | ideas 16777216 | sendable 0.0000% | failed 16777216 | messages per key 416.1016
+
+## key 10, personality seed 26
+key 10 | ttttttt | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttttttt | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttttttt | 3 letters | ideas 125 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | ttttttt | 4 letters | ideas 625 | sendable 100.0000% | failed 0 | messages per key 0.0028
+key 10 | ttttttt | 5 letters | ideas 3125 | sendable 100.0000% | failed 0 | messages per key 0.0276
+key 10 | ttttttt | 6 letters | ideas 15625 | sendable 100.0000% | failed 0 | messages per key 0.2756
+key 10 | ttttttt | 7 letters | ideas 78125 | sendable 82.9542% | failed 13317 | messages per key 2.7557
+
+## key 10, personality seed 26
+key 10 | oooooooooo | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 3 letters | ideas 125 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 4 letters | ideas 625 | sendable 97.1200% | failed 18 | messages per key 0.0002
+key 10 | oooooooooo | 5 letters | ideas 3125 | sendable 93.3440% | failed 208 | messages per key 0.0009
+key 10 | oooooooooo | 6 letters | ideas 15625 | sendable 87.6736% | failed 1926 | messages per key 0.0043
+key 10 | oooooooooo | 7 letters | ideas 78125 | sendable 74.0326% | failed 20287 | messages per key 0.0215
+key 10 | oooooooooo | 8 letters | ideas 390625 | sendable 43.8088% | failed 219497 | messages per key 0.1076
+key 10 | oooooooooo | 9 letters | ideas 1953125 | sendable 10.5700% | failed 1746680 | messages per key 0.5382
+key 10 | oooooooooo | 10 letters | ideas 9765625 | sendable 0.7380% | failed 9693552 | messages per key 2.6911
+
+## key 10, personality seed 26
+key 10 | ttaaaaa | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttaaaaa | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttaaaaa | 3 letters | ideas 250 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | ttaaaaa | 4 letters | ideas 2500 | sendable 100.0000% | failed 0 | messages per key 0.0028
+key 10 | ttaaaaa | 5 letters | ideas 25000 | sendable 99.9800% | failed 5 | messages per key 0.0276
+key 10 | ttaaaaa | 6 letters | ideas 250000 | sendable 82.9448% | failed 42638 | messages per key 0.2756
+key 10 | ttaaaaa | 7 letters | ideas 2500000 | sendable 6.6579% | failed 2333552 | messages per key 2.7557
+
+## key 10, personality seed 26
+key 10 | aaaaaaa | 1 letters | ideas 10 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | aaaaaaa | 2 letters | ideas 100 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | aaaaaaa | 3 letters | ideas 1000 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | aaaaaaa | 4 letters | ideas 10000 | sendable 97.4300% | failed 257 | messages per key 0.0028
+key 10 | aaaaaaa | 5 letters | ideas 100000 | sendable 86.0630% | failed 13937 | messages per key 0.0276
+key 10 | aaaaaaa | 6 letters | ideas 1000000 | sendable 37.3860% | failed 626140 | messages per key 0.2756
+key 10 | aaaaaaa | 7 letters | ideas 10000000 | sendable 1.7340% | failed 9826603 | messages per key 2.7557
+
+## key 10, personality seed 1
+key 10 | ttttttt | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttttttt | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttttttt | 3 letters | ideas 125 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | ttttttt | 4 letters | ideas 625 | sendable 100.0000% | failed 0 | messages per key 0.0028
+key 10 | ttttttt | 5 letters | ideas 3125 | sendable 100.0000% | failed 0 | messages per key 0.0276
+key 10 | ttttttt | 6 letters | ideas 15625 | sendable 100.0000% | failed 0 | messages per key 0.2756
+key 10 | ttttttt | 7 letters | ideas 78125 | sendable 81.1366% | failed 14737 | messages per key 2.7557
+
+## key 10, personality seed 1
+key 10 | oooooooooo | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 3 letters | ideas 125 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 4 letters | ideas 625 | sendable 99.3600% | failed 4 | messages per key 0.0002
+key 10 | oooooooooo | 5 letters | ideas 3125 | sendable 97.6320% | failed 74 | messages per key 0.0009
+key 10 | oooooooooo | 6 letters | ideas 15625 | sendable 91.3536% | failed 1351 | messages per key 0.0043
+key 10 | oooooooooo | 7 letters | ideas 78125 | sendable 72.3046% | failed 21637 | messages per key 0.0215
+key 10 | oooooooooo | 8 letters | ideas 390625 | sendable 34.8454% | failed 254510 | messages per key 0.1076
+key 10 | oooooooooo | 9 letters | ideas 1953125 | sendable 6.7307% | failed 1821666 | messages per key 0.5382
+key 10 | oooooooooo | 10 letters | ideas 9765625 | sendable 0.5535% | failed 9711575 | messages per key 2.6911
+
+## key 10, personality seed 1
+key 10 | ttaaaaa | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttaaaaa | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttaaaaa | 3 letters | ideas 250 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | ttaaaaa | 4 letters | ideas 2500 | sendable 100.0000% | failed 0 | messages per key 0.0028
+key 10 | ttaaaaa | 5 letters | ideas 25000 | sendable 99.9480% | failed 13 | messages per key 0.0276
+key 10 | ttaaaaa | 6 letters | ideas 250000 | sendable 80.5672% | failed 48582 | messages per key 0.2756
+key 10 | ttaaaaa | 7 letters | ideas 2500000 | sendable 6.4818% | failed 2337956 | messages per key 2.7557
+
+## key 10, personality seed 1
+key 10 | aaaaaaa | 1 letters | ideas 10 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | aaaaaaa | 2 letters | ideas 100 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | aaaaaaa | 3 letters | ideas 1000 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | aaaaaaa | 4 letters | ideas 10000 | sendable 98.2800% | failed 172 | messages per key 0.0028
+key 10 | aaaaaaa | 5 letters | ideas 100000 | sendable 86.0860% | failed 13914 | messages per key 0.0276
+key 10 | aaaaaaa | 6 letters | ideas 1000000 | sendable 35.1996% | failed 648004 | messages per key 0.2756
+key 10 | aaaaaaa | 7 letters | ideas 10000000 | sendable 1.6848% | failed 9831518 | messages per key 2.7557
+
+## key 10, personality seed 2
+key 10 | ttttttt | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttttttt | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttttttt | 3 letters | ideas 125 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | ttttttt | 4 letters | ideas 625 | sendable 100.0000% | failed 0 | messages per key 0.0028
+key 10 | ttttttt | 5 letters | ideas 3125 | sendable 100.0000% | failed 0 | messages per key 0.0276
+key 10 | ttttttt | 6 letters | ideas 15625 | sendable 100.0000% | failed 0 | messages per key 0.2756
+key 10 | ttttttt | 7 letters | ideas 78125 | sendable 78.4922% | failed 16803 | messages per key 2.7557
+
+## key 10, personality seed 2
+key 10 | oooooooooo | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 3 letters | ideas 125 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | oooooooooo | 4 letters | ideas 625 | sendable 99.6800% | failed 2 | messages per key 0.0002
+key 10 | oooooooooo | 5 letters | ideas 3125 | sendable 96.3520% | failed 114 | messages per key 0.0009
+key 10 | oooooooooo | 6 letters | ideas 15625 | sendable 89.9136% | failed 1576 | messages per key 0.0043
+key 10 | oooooooooo | 7 letters | ideas 78125 | sendable 69.9072% | failed 23510 | messages per key 0.0215
+key 10 | oooooooooo | 8 letters | ideas 390625 | sendable 31.3357% | failed 268220 | messages per key 0.1076
+key 10 | oooooooooo | 9 letters | ideas 1953125 | sendable 5.3046% | failed 1849520 | messages per key 0.5382
+key 10 | oooooooooo | 10 letters | ideas 9765625 | sendable 0.3954% | failed 9727015 | messages per key 2.6911
+
+## key 10, personality seed 2
+key 10 | ttaaaaa | 1 letters | ideas 5 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttaaaaa | 2 letters | ideas 25 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | ttaaaaa | 3 letters | ideas 250 | sendable 100.0000% | failed 0 | messages per key 0.0003
+key 10 | ttaaaaa | 4 letters | ideas 2500 | sendable 100.0000% | failed 0 | messages per key 0.0028
+key 10 | ttaaaaa | 5 letters | ideas 25000 | sendable 99.9400% | failed 15 | messages per key 0.0276
+key 10 | ttaaaaa | 6 letters | ideas 250000 | sendable 77.4364% | failed 56409 | messages per key 0.2756
+key 10 | ttaaaaa | 7 letters | ideas 2500000 | sendable 5.7366% | failed 2356585 | messages per key 2.7557
+
+## key 10, personality seed 2
+key 10 | aaaaaaa | 1 letters | ideas 10 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | aaaaaaa | 2 letters | ideas 100 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 10 | aaaaaaa | 3 letters | ideas 1000 | sendable 99.0000% | failed 10 | messages per key 0.0003
+key 10 | aaaaaaa | 4 letters | ideas 10000 | sendable 96.6200% | failed 338 | messages per key 0.0028
+key 10 | aaaaaaa | 5 letters | ideas 100000 | sendable 83.6320% | failed 16368 | messages per key 0.0276
+key 10 | aaaaaaa | 6 letters | ideas 1000000 | sendable 31.8706% | failed 681294 | messages per key 0.2756
+key 10 | aaaaaaa | 7 letters | ideas 10000000 | sendable 1.4768% | failed 9852319 | messages per key 2.7557
+
+## key 12, personality seed 26
+key 12 | tttttttt | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | tttttttt | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | tttttttt | 3 letters | ideas 216 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | tttttttt | 4 letters | ideas 1296 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | tttttttt | 5 letters | ideas 7776 | sendable 100.0000% | failed 0 | messages per key 0.0005
+key 12 | tttttttt | 6 letters | ideas 46656 | sendable 100.0000% | failed 0 | messages per key 0.0062
+key 12 | tttttttt | 7 letters | ideas 279936 | sendable 100.0000% | failed 0 | messages per key 0.0748
+key 12 | tttttttt | 8 letters | ideas 1679616 | sendable 98.7942% | failed 20253 | messages per key 0.8977
+
+## key 12, personality seed 26
+key 12 | oooooooooo | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooooo | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooooo | 3 letters | ideas 216 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooooo | 4 letters | ideas 1296 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooooo | 5 letters | ideas 7776 | sendable 99.9486% | failed 4 | messages per key 0.0000
+key 12 | oooooooooo | 6 letters | ideas 46656 | sendable 99.4577% | failed 253 | messages per key 0.0001
+key 12 | oooooooooo | 7 letters | ideas 279936 | sendable 97.4462% | failed 7149 | messages per key 0.0006
+key 12 | oooooooooo | 8 letters | ideas 1679616 | sendable 87.7048% | failed 206512 | messages per key 0.0035
+key 12 | oooooooooo | 9 letters | ideas 10077696 | sendable 54.6275% | failed 4572506 | messages per key 0.0210
+key 12 | oooooooooo | 10 letters | ideas 60466176 | sendable 14.4352% | failed 51737736 | messages per key 0.1262
+
+## key 12, personality seed 26
+key 12 | ttaaaaa | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttaaaaa | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttaaaaa | 3 letters | ideas 432 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttaaaaa | 4 letters | ideas 5184 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttaaaaa | 5 letters | ideas 62208 | sendable 100.0000% | failed 0 | messages per key 0.0005
+key 12 | ttaaaaa | 6 letters | ideas 746496 | sendable 99.9870% | failed 97 | messages per key 0.0062
+key 12 | ttaaaaa | 7 letters | ideas 8957952 | sendable 85.5740% | failed 1292270 | messages per key 0.0748
+
+## key 12, personality seed 26
+key 12 | aaaaaaa | 1 letters | ideas 12 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | aaaaaaa | 2 letters | ideas 144 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | aaaaaaa | 3 letters | ideas 1728 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | aaaaaaa | 4 letters | ideas 20736 | sendable 99.9711% | failed 6 | messages per key 0.0000
+key 12 | aaaaaaa | 5 letters | ideas 248832 | sendable 99.0178% | failed 2444 | messages per key 0.0005
+key 12 | aaaaaaa | 6 letters | ideas 2985984 | sendable 89.9214% | failed 300946 | messages per key 0.0062
+key 12 | aaaaaaa | 7 letters | ideas 35831808 | sendable 40.5546% | failed 21300369 | messages per key 0.0748
+
+## key 12, personality seed 1
+key 12 | ttttttt | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 3 letters | ideas 216 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 4 letters | ideas 1296 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 5 letters | ideas 7776 | sendable 100.0000% | failed 0 | messages per key 0.0005
+key 12 | ttttttt | 6 letters | ideas 46656 | sendable 100.0000% | failed 0 | messages per key 0.0062
+key 12 | ttttttt | 7 letters | ideas 279936 | sendable 100.0000% | failed 0 | messages per key 0.0748
+
+## key 12, personality seed 1
+key 12 | oooooooo | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 3 letters | ideas 216 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 4 letters | ideas 1296 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 5 letters | ideas 7776 | sendable 99.7428% | failed 20 | messages per key 0.0000
+key 12 | oooooooo | 6 letters | ideas 46656 | sendable 99.0826% | failed 428 | messages per key 0.0001
+key 12 | oooooooo | 7 letters | ideas 279936 | sendable 96.4956% | failed 9810 | messages per key 0.0006
+key 12 | oooooooo | 8 letters | ideas 1679616 | sendable 84.0728% | failed 267515 | messages per key 0.0035
+
+## key 12, personality seed 2
+key 12 | ttttttt | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 3 letters | ideas 216 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 4 letters | ideas 1296 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | ttttttt | 5 letters | ideas 7776 | sendable 100.0000% | failed 0 | messages per key 0.0005
+key 12 | ttttttt | 6 letters | ideas 46656 | sendable 100.0000% | failed 0 | messages per key 0.0062
+key 12 | ttttttt | 7 letters | ideas 279936 | sendable 100.0000% | failed 0 | messages per key 0.0748
+
+## key 12, personality seed 2
+key 12 | oooooooo | 1 letters | ideas 6 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 2 letters | ideas 36 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 3 letters | ideas 216 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 4 letters | ideas 1296 | sendable 100.0000% | failed 0 | messages per key 0.0000
+key 12 | oooooooo | 5 letters | ideas 7776 | sendable 99.9228% | failed 6 | messages per key 0.0000
+key 12 | oooooooo | 6 letters | ideas 46656 | sendable 99.3313% | failed 312 | messages per key 0.0001
+key 12 | oooooooo | 7 letters | ideas 279936 | sendable 96.8454% | failed 8831 | messages per key 0.0006
+key 12 | oooooooo | 8 letters | ideas 1679616 | sendable 84.9076% | failed 253495 | messages per key 0.0035

@@ -24,3 +24,5 @@ Live at https://junkerfamily.github.io/breadcrumbs/
   13. `13-traits.js`: do the number of traits and the 1-10 scale matter?
   14. `14-pattern.c`, `14-small.c`, `words-567.txt`: words that must follow an agreed pattern of lengths, such as 5, 6, 7
   15. `15-story.js`, `words-story.txt`: who, did what, where: an agreed kind of word at each spot
+  16. `16-check-first.c`: the sender checks that a key is unique, and rewords or picks another shuffle if it is not
+  17. `17-growing-key.c`: two wordings per meaning with a uniqueness check, on keys of 8 to 12 letters: how the gain changes as the key grows

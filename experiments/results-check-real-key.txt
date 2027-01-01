@@ -1,0 +1,142 @@
+# Real 26-letter key: the sender checks each finished key against every possible message (words-story.txt, each slot 100 words = 50 meanings x 2 wordings).
+# If a key had a second explanation the sender would switch wording.
+
+## two sentences, 36 letters, choosier letters (9% of pairs alike), seed 1717
+6 words, 36 letters, meeting at letter 29
+  key 1: 164145 pasts at letter 29, 0s
+  key 2: 18543 pasts at letter 29, 0s
+  key 3: 11484 pasts at letter 29, 0s
+  key 4: 406896 pasts at letter 29, 0s
+  key 5: 9909 pasts at letter 29, 0s
+  key 6: 7964 pasts at letter 29, 0s
+  key 7: 25990 pasts at letter 29, 0s
+  key 8: 9760 pasts at letter 29, 0s
+  key 9: 863 pasts at letter 29, 0s
+  key 10: 50781 pasts at letter 29, 0s
+  key 11: 13 pasts at letter 29, 0s
+  key 12: 147774 pasts at letter 29, 0s
+  key 13: 35360 pasts at letter 29, 0s
+  key 14: 3914 pasts at letter 29, 0s
+  key 15: 486 pasts at letter 29, 0s
+  key 16: 3133 pasts at letter 29, 0s
+  key 17: 69780 pasts at letter 29, 0s
+  key 18: 170 pasts at letter 29, 0s
+  key 19: 16844 pasts at letter 29, 0s
+  key 20: 182784 pasts at letter 29, 0s
+  key 21: 11919 pasts at letter 29, 0s
+  key 22: 6585156 pasts at letter 29, 0s
+  key 23: 73425 pasts at letter 29, 0s
+  key 24: 2557042 pasts at letter 29, 0s
+  key 25: 8862 pasts at letter 29, 0s
+  beginnings sent down: 10000000000, kept 25, 708s
+  ACDLHVRPGXWUFEJMYTSNOBKIQZ [snake prayed citadel moose surfed pasture] explanations 1 TRUE ONE FOUND
+  AGNCJVDBOZIRMEQWUYLHSTKPXF [puppy bought academy stork kissed pasture] explanations 1 TRUE ONE FOUND
+  RBOJFICZGUVKMESDXQPYNHALWT [coach helped gallery gecko dashed nowhere] explanations 1 TRUE ONE FOUND
+  JEKZANHVICDTMSRPQFGYOXBLUW [camel skated pasture goose worked jungles] explanations 1 TRUE ONE FOUND
+  OXQPGTLJMEKDWNAVUCBHYIZSFR [alien played glacier lemur dipped dungeon] explanations 1 TRUE ONE FOUND
+  LJMIQZKEFPBOCAHTGSWYNDUXRV [lemur picked iceberg fairy sobbed arizona] explanations 1 TRUE ONE FOUND
+  ASKJQTPWVGOLREFUZCBXYMHIDN [eagle kicked volcano kitty called outside] explanations 1 TRUE ONE FOUND
+  NEIVXZMRWOABGSKLUFJDHPQTYC [moose yawned hammock dwarf bumped streams] explanations 1 TRUE ONE FOUND
+  UQFRVWCMEIGZKDSJBLNOXHTYPA [ghost kicked hideout beast chewed england] explanations 1 TRUE ONE FOUND
+  HUWXDNBTOYZVEMJRPACKSIGQLF [angel winked savanna angel meowed stadium] explanations 1 TRUE ONE FOUND
+  FZASNLWRCUKTDOXMEJPIHGVYBQ [baker rinsed valleys hippo pulled toronto] explanations 1 TRUE ONE FOUND
+  MWKAQFOULPYRXSTICZGJEHVNBD [lions hissed castles goose kissed planets] explanations 1 TRUE ONE FOUND
+  EMVBCIUFGZARJYNDWLXHOPSTQK [sloth parked stadium robot melted gallery] explanations 1 TRUE ONE FOUND
+  JGBNRDAZFVMEKPXUHWOYTSILQC [sloth kicked islands moths dreamt treetop] explanations 1 TRUE ONE FOUND
+  OFGDVUJKEYLQPNWXZTHRAISMBC [mouse licked kingdom uncle picked dungeon] explanations 1 TRUE ONE FOUND
+  LNJOPWZQAVBYXSTDGUFEMIKRHC [baker stared prairie tiger howled bahamas] explanations 1 TRUE ONE FOUND
+  DPZYWGNJIEMXKSUTAQVFRLBCOH [wasps walked florida beast chewed streams] explanations 1 TRUE ONE FOUND
+  BJZXKNWOYMFERSAUIQPLGHVCDT [doggy pulled offices stork hissed islands] explanations 1 TRUE ONE FOUND
+  SYQWTKECFVGDRPXHLZIUOJBNAM [niece jogged pasture sheep warmed hilltop] explanations 1 TRUE ONE FOUND
+  EWRNTQVYBLAJFGXCUOHIZMSPDK [chick landed college niece walked iceberg] explanations 1 TRUE ONE FOUND
+  RHPLBIXOQFAYDTNSJKZCMUGVWE [mummy smiled germany clown sailed airport] explanations 1 TRUE ONE FOUND
+  QAGFNVTRWIPHJEMZUCBDLYKSOX [teddy purred nursery elves hurled cottage] explanations 1 TRUE ONE FOUND
+  QZFKEWMAHDGNXSUJPVLBTICORY [llama napped faraway twins prayed bridges] explanations 1 TRUE ONE FOUND
+  BOJIXAUPYTDNLSKEQRMVWCHGZF [pilot yelled cabinet camel lifted closets] explanations 1 TRUE ONE FOUND
+  CWVMBODQXPFANRTSLGEJZKUHIY [quail looked faraway mouse yelled jupiter] explanations 1 TRUE ONE FOUND
+6 words: 25 of 25 unwound to the true message only (true one found 25). total 709s
+
+## one sentence, a who and a did (29 letters), the page's own personalities (47% alike), seed 2929
+5 words, 29 letters, meeting at letter 25
+  key 1: 4649400 pasts at letter 25, 0s
+  key 2: 1883784 pasts at letter 25, 1s
+  key 3: 3639154 pasts at letter 25, 1s
+  key 4: 6248820 pasts at letter 25, 3s
+  key 5: 2782080 pasts at letter 25, 1s
+  key 6: 48249 pasts at letter 25, 0s
+  key 7: 626400 pasts at letter 25, 1s
+  key 8: 16080744 pasts at letter 25, 9s
+  key 9: 25749 pasts at letter 25, 0s
+  key 10: 310404 pasts at letter 25, 0s
+  key 11: 9093600 pasts at letter 25, 1s
+  key 12: 222264 pasts at letter 25, 0s
+  key 13: 12344760 pasts at letter 25, 2s
+  key 14: 33316848 pasts at letter 25, 2s
+  key 15: 728913 pasts at letter 25, 1s
+  key 16: 347760 pasts at letter 25, 0s
+  key 17: 676378 pasts at letter 25, 0s
+  key 18: 7620480 pasts at letter 25, 2s
+  key 19: 197136 pasts at letter 25, 0s
+  key 20: 611200 pasts at letter 25, 1s
+  key 21: 76099392 pasts at letter 25, 7s
+  key 22: 21517776 pasts at letter 25, 1s
+  key 23: 808192 pasts at letter 25, 0s
+  key 24: 89640 pasts at letter 25, 0s
+  key 25: 15915444 pasts at letter 25, 6s
+  key 26: 50112 pasts at letter 25, 0s
+  key 27: 2371450 pasts at letter 25, 0s
+  key 28: 513000 pasts at letter 25, 0s
+  key 29: 4496160 pasts at letter 25, 1s
+  key 30: 10560 pasts at letter 25, 0s
+  key 31: 58590 pasts at letter 25, 0s
+  key 32: 5503130 pasts at letter 25, 1s
+  key 33: 472436 pasts at letter 25, 1s
+  key 34: 2206800 pasts at letter 25, 1s
+  key 35: 2610336 pasts at letter 25, 0s
+  key 36: 232848 pasts at letter 25, 0s
+  key 37: 9483936 pasts at letter 25, 3s
+  key 38: 5277996 pasts at letter 25, 2s
+  key 39: 2362590 pasts at letter 25, 1s
+  key 40: 16283 pasts at letter 25, 0s
+  beginnings sent down: 6700000000, kept 885, 62s
+  VEJINFRKPSABCDTYMHZGXLUQWO [crane parked drawers nurse jogged] explanations 1 TRUE ONE FOUND
+  YNFWCGPZLJXUTDIAQRHSKEMVBO [daddy roared mansion angel prayed] explanations 1 TRUE ONE FOUND
+  IBRKFHWGVYZPDTLOUEACSMQXNJ [heron surfed seaside piggy taught] explanations 1 TRUE ONE FOUND
+  ZCNULRAKGXYIMDEVTSBPQWHFOJ [finch dashed stables miner licked] explanations 1 TRUE ONE FOUND
+  YZXJRNWPSMVECDIUTALGKOQFHB [birds tossed deserts doggy kicked] explanations 1 TRUE ONE FOUND
+  IOPEVWQGXFJYCDUMTBNHLKSAZR [beast jogged capital quail hooted] explanations 1 TRUE ONE FOUND
+  RGLQCJNKHPVITDMYUZXSBFAEOW [twins mopped montana judge zapped] explanations 1 TRUE ONE FOUND
+  EAPBMGLFSJUYIDTCVOWKNRZHXQ [giant purred seaside bears wished] explanations 1 TRUE ONE FOUND
+  SHWZTRBFKAIVEDYQNOPLGMJCXU [angel hugged palaces niece prayed] explanations 1 TRUE ONE FOUND
+  ZARKWPOHEVCUTDIXFNBJSMLGYQ [girls kicked academy rhino hopped] explanations 1 TRUE ONE FOUND
+  QJFHIENXSBOPYTVDLWKRGCMZUA [enemy bowled planets groom dreamt] explanations 1 TRUE ONE FOUND
+  UXLVGBOKWSFPEDYTCJQZARNMHI [eagle meowed jamaica horse kissed] explanations 1 TRUE ONE FOUND
+  URZLISFHJNECVDTYMOKGQBPWAX [kings hurled outside judge lurked] explanations 1 TRUE ONE FOUND
+  JCMESWLXKBYUTDVNZRAFQHPOIG [kings sighed laundry tiger bowled] explanations 1 TRUE ONE FOUND
+  ECBNKLGOJFTYVDMUZQWSPXRAHI [tiger walked sandbox moths melted] explanations 1 TRUE ONE FOUND
+  TAMLXHSNBKZIVDYUCEGOPJFWQR [human bought bedroom alien tapped] explanations 1 TRUE ONE FOUND
+  VOBSIQNHAUMCEDTRPJLWGZXKFY [robin gasped country fairy waited] explanations 1 TRUE ONE FOUND
+  BUWLZFXCDIMYJTVPHSKGROAQNE [actor waited seaport queen bought] explanations 1 TRUE ONE FOUND
+  XTWCHPSKQFRLUDYMJGZBAEVNOI [clown washed jungles robin smiled] explanations 1 TRUE ONE FOUND
+  LSVBNHOFKQRECDYTIMXAPZJWUG [scout kicked capital lemur hooted] explanations 1 TRUE ONE FOUND
+  HVBEPWQKAFNUTDMICGXLSJOYZR [buddy wished temples actor walked] explanations 1 TRUE ONE FOUND
+  KMEIAQRLHBWUVDYSNXZJGOCPTF [raven helped outback foxes buzzed] explanations 1 TRUE ONE FOUND
+  IWECAGONSJHKUDMTYRLBZPVXQF [pilot danced balcony kings played] explanations 1 TRUE ONE FOUND
+  TYUGXNFWORLECDIMAKSJBQHZVP [mummy rushed castles judge gasped] explanations 1 TRUE ONE FOUND
+  KFEOAGLRSTYCIDVMNHPJBXQZUW [teddy melted valleys tiger washed] explanations 1 TRUE ONE FOUND
+  ECVPNZAWHSYMIDTLJGRXOBUQKF [otter mopped closets gecko hopped] explanations 1 TRUE ONE FOUND
+  AFKRQJBOPHYEVDMTUXGLZSWCNI [squid ripped orchard gecko helped] explanations 1 TRUE ONE FOUND
+  CKIEVXARLZQTUDHNOFPBSWMJYG [guard strode germany wasps prayed] explanations 1 TRUE ONE FOUND
+  FKSJMOPZXQAVYDUTELHWBINCGR [sloth oinked bonfire clown walked] explanations 1 TRUE ONE FOUND
+  ENKPHZLQJBWOCDVMUFXRAIGTYS [frogs danced bridges mommy purred] explanations 1 TRUE ONE FOUND
+  VZPIGHOSBXQCTDUERWJKFANMYL [troll rested pasture puppy chewed] explanations 1 TRUE ONE FOUND
+  OCEMKFJQRGBNTDVUXSHWLPAZYI [mouse picked neptune nurse wished] explanations 1 TRUE ONE FOUND
+  CEJMBOLGFAWKYDTINZXPSUQRVH [squid tossed gardens kitty zapped] explanations 1 TRUE ONE FOUND
+  JCMIEWPNXSAUTDYVFBORQHKGZL [diver burped dungeon nurse hummed] explanations 1 TRUE ONE FOUND
+  PUVIENRFBMDJLTSAWQHXCOYKGZ [koala rushed cottage child taught] explanations 1 TRUE ONE FOUND
+  UBSMHFGWLTYICDEVPRQZXANOKJ [mouse swayed hilltop coach pulled] explanations 1 TRUE ONE FOUND
+  NAECIJQGFPKYUDMVHBWSXLTRZO [elves hummed germany kings howled] explanations 1 TRUE ONE FOUND
+  GZNSPOBHFRLICDTYUKXAQWEMVJ [niece ripped paddock mommy roared] explanations 1 TRUE ONE FOUND
+  LSIOXPHNEVMUTDYQGKFBWJRCAZ [miner caught terrace giant served] explanations 1 TRUE ONE FOUND
+  LWSIJBXHAPTUYDCRGZQFKVMEON [tutor looked beaches snail rolled] explanations 1 TRUE ONE FOUND
+5 words: 40 of 40 unwound to the true message only (true one found 40). total 159s
